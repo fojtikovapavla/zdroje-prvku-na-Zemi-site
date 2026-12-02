@@ -3,11 +3,62 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Přednáška 5 — Od ropy k plastům a zpět</title>
+<title>Přednáška&nbsp;5 — Od ropy k&nbsp;plastům</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.6.1/dist/reveal.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="assets/css/theme.css">
+<style>
+  .reveal { font-size: 34px; }
+  .reveal .goal-list .item { font-size: 34px; line-height: 1.35; }
+  .reveal .goal-list.tight .item { font-size: 27px; line-height: 1.38; }
+  .reveal .kicker { font-size: 25px; }
+  .reveal .tag-label { font-size: 25px; }
+  .reveal .prose { font-size: 34px; }
+  .reveal .prose.tight { font-size: 29px; }
+  .reveal .prose.small { font-size: 26px; line-height: 1.4; }
+  .reveal h3.title { font-size: 38px; margin-bottom: 16px; }
+  .reveal .compare-panel h4 { font-size: 30px; }
+  .reveal .compare-panel p { font-size: 26px; line-height: 1.4; margin: 0; }
+  .reveal .src-line, .reveal .caption { font-size: 25px; line-height: 1.4; }
+  .reveal .stat span { font-size: 24px; }
+  .reveal .stat b { font-size: 48px; }
+  .reveal .slot-card .slot-id { font-size: 23px; }
+  .reveal .slot-card h4 { font-size: 31px; }
+  .reveal .slot-card p { font-size: 25px; line-height: 1.4; }
+  .reveal .slot-card .who { font-size: 22px; }
+  .reveal .owid-link { font-size: 22px; }
+  .reveal .src-item b { font-size: 24px; }
+  .reveal .src-item span { font-size: 21px; }
+  .reveal .src-item .use { font-size: 20px; }
+  .reveal table.data-table { font-size: 26px; }
+  .reveal table.data-table th { font-size: 21px; }
+  .reveal table.data-table td { padding: 8px 12px; }
+  .reveal .data-hint2 { font-size: 23px; }
+  .reveal .task-panel { background: var(--accent-soft); border-radius: 18px; padding: 26px 34px; }
+  .reveal .task-panel li { font-size: 28px; line-height: 1.4; margin-bottom: 10px; }
+  .reveal .answer-panel { background: var(--water-soft); border-radius: 18px; padding: 24px 32px; }
+  .reveal .answer-panel p { font-size: 27px; line-height: 1.4; }
+  .reveal .audience-instructions { background: var(--surface-2); border-left: 8px solid var(--primary); border-radius: 0 16px 16px 0; padding: 18px 26px; margin-top: 20px; font-size: 26px; line-height: 1.4; }
+  .reveal .formula.sm { font-size: 26px; }
+  .reveal .formula.md { font-size: 28px; }
+  .reveal .think-slide .facilitate { font-size: 26px; max-width: 60ch; }
+  .reveal .think-slide .question { font-size: 48px; }
+  .reveal .diagram-wrap.tight { padding: 18px 22px; }
+  .reveal .scenario-text { font-size: 27px; }
+  .reveal .task-steps { font-size: 27px; }
+  .reveal .task-steps li { margin-bottom: 8px; }
+  .reveal .mt { margin-top: 18px; }
+  .reveal .mb0 { margin-bottom: 0; }
+  .reveal .fig { display:block; width:100%; max-height:470px; object-fit:contain; background:#fff; border-radius:12px; padding:8px; box-sizing:border-box; }
+  .reveal .fig.short { max-height:400px; }
+  .reveal .nowrap { white-space: nowrap; }
+  .reveal .formula.eq { font-family: var(--font-body); font-size: 25px; line-height: 1.55; margin: 0; padding: 10px 16px; }
+  .reveal .formula.eq .lab { color: var(--ink-muted); font-size: 21px; }
+  .reveal .src-grid.dense { gap: 12px; }
+  .reveal .task-panel.sm li { font-size: 25px; margin-bottom: 8px; }
+  .reveal .task-panel.sm { padding: 20px 26px; }
+</style>
 </head>
 <body>
 <div class="reveal">
@@ -16,14 +67,14 @@
     <!-- 1 cover -->
     <section class="cover-slide">
       <div>
-        <div class="eyebrow">Chemické principy a udržitelnost · Blok 2</div>
-        <h1>Od ropy k plastům a zpět</h1>
-        <p class="sub">Petrochemie · typy a syntéza polymerů · plastový odpad · recyklace · bioplasty</p>
+        <div class="eyebrow">Chemické principy a&nbsp;udržitelnost · Blok 2</div>
+        <h1>Od ropy k&nbsp;plastům</h1>
+        <p class="sub">Zdroje uhlíku, petrochemie, polymery a&nbsp;jejich vlastnosti · seminární úlohy pro manažery</p>
       </div>
-      <div class="foot"><div class="bar"></div><span>Přednáška 5 · Zdroje prvků na Zemi</span></div>
+      <div class="foot"><div class="bar"></div><span>Přednáška&nbsp;5 · Zdroje prvků na Zemi</span></div>
       <aside class="notes">
-        Výklad ~60 min, pak prezentace T5 (recyklace plastů) a T6 (bioplasty). Uhlík a vodík jako stavební prvky: odkud se berou a kam se vracejí.
-        Zdroje: podklad 10 (Zdroje a výroba organických látek, loňská přednáška); Peer, Najser, Chlond (2013), Syntéza kapalných paliv; Petrochemicals Europe, Flowchart (2023); Our World in Data, Plastic Pollution (Geyer et al. 2017; OECD Global Plastics Outlook 2022); Ramirez-Corredores (2024).
+        Celkem 135&nbsp;min (přednáška a&nbsp;seminář dohromady): výklad s&nbsp;krátkými úlohami ~70&nbsp;min, seminární práce ~30&nbsp;min, prezentace T5 (recyklace plastů) a&nbsp;T6 (bioplasty) 2&nbsp;×&nbsp;15&nbsp;min, rezerva ~5&nbsp;min. Recyklace a&nbsp;bioplasty jsou záměrně jen naznačené: patří studentským prezentacím. Samostatný seminář 5 se nekoná, jeho úlohy jsou součástí této přednášky. Podrobnosti v&nbsp;prednaska-5-poznamky.html.
+        Hlavní zdroje: Zdroje a&nbsp;výroba organických látek (2025); IEA (2018) The Future of Petrochemicals; Our World in Data (Geyer et&nbsp;al. 2017; OECD 2022); Blažek a&nbsp;Rábl (2006); Petrochemicals Europe (2023). Úplný seznam je na předposledním slidu.
       </aside>
     </section>
 
@@ -31,350 +82,1112 @@
     <section>
       <div class="kicker">Cíle přednášky</div>
       <div class="goal-list">
-        <div class="item"><span class="dot"></span><span>Popsat cestu od ropy a zemního plynu k monomerům (parní krakování, reformování, syntézní plyn)</span></div>
-        <div class="item"><span class="dot"></span><span>Rozlišit adiční a kondenzační polymery, termoplasty a reaktoplasty</span></div>
-        <div class="item"><span class="dot"></span><span>Z dat popsat, co se děje s plastovým odpadem, a proč se recykluje tak málo</span></div>
-        <div class="item"><span class="dot"></span><span>Rozlišit „biologicky založený“ a „biologicky rozložitelný“ plast</span></div>
+        <div class="item"><span class="dot"></span><span>Popsat cestu uhlíku od <b>ropy, zemního plynu a&nbsp;uhlí</b> k&nbsp;základním chemikáliím</span></div>
+        <div class="item"><span class="dot"></span><span>Vysvětlit princip <b>parního krakování</b>, <b>katalytického reformování</b> a&nbsp;syntéz ze <b>syntézního plynu</b></span></div>
+        <div class="item"><span class="dot"></span><span>Rozlišit <b>řetězovou a&nbsp;stupňovitou</b> polymeraci a&nbsp;propojit strukturu polymeru s&nbsp;jeho vlastnostmi</span></div>
+        <div class="item"><span class="dot"></span><span>Použít chemii při rozhodování o&nbsp;<b>surovinách, uhlíkové stopě a&nbsp;regulaci</b> výrobků</span></div>
       </div>
+      <aside class="notes">Ohlaste strukturu: dvě kapitoly výkladu s&nbsp;krátkými výpočty, pak seminární práce ve skupinách (tři manažerské případy), nakonec dvě prezentace. Kalkulačky nebo telefony připravit.</aside>
     </section>
 
-    <!-- 3 production chart -->
+    <!-- 3 IEA -->
     <section>
-      <div class="tag-label data">Data · světová výroba plastů</div>
-      <div class="row middle">
-        <div class="col" style="flex:1.4">
-          <div class="diagram-wrap">
-            <svg viewBox="0 0 600 320" role="img" aria-label="Výroba plastů: 2 Mt v roce 1950, 120 Mt v 1990, 460 Mt v 2019">
-              <line x1="70" y1="280" x2="580" y2="280" stroke="var(--line)" stroke-width="2"/>
-              <line x1="70" y1="184" x2="580" y2="184" stroke="var(--line)" stroke-dasharray="4 6"/>
-              <line x1="70" y1="88" x2="580" y2="88" stroke="var(--line)" stroke-dasharray="4 6"/>
-              <g font-family="var(--font-mono)" font-size="18" fill="var(--ink-muted)">
-                <text x="50" y="286" text-anchor="end">0</text>
-                <text x="50" y="190" text-anchor="end">200</text>
-                <text x="50" y="94" text-anchor="end">400</text>
-                <text x="70" y="312" text-anchor="middle">1950</text>
-                <text x="212" y="312" text-anchor="middle">1970</text>
-                <text x="354" y="312" text-anchor="middle">1990</text>
-                <text x="496" y="312" text-anchor="middle">2010</text>
-              </g>
-              <polyline points="70,279 141,276.2 212,263.2 283,246.4 354,222.4 425.1,177.8 496.1,129.8 531.6,97.1 560,59.3" fill="none" stroke="var(--accent)" stroke-width="5" stroke-linejoin="round"/>
-              <circle cx="560" cy="59.3" r="6" fill="var(--accent)"/>
-              <text x="550" y="42" text-anchor="end" font-size="20" font-weight="700" fill="var(--accent)" font-family="var(--font-body)">460 Mt (2019)</text>
-              <text x="80" y="262" font-size="18" fill="var(--ink-soft)" font-family="var(--font-body)">2 Mt</text>
-              <text x="58" y="30" text-anchor="end" font-size="16" fill="var(--ink-muted)" font-family="var(--font-mono)">Mt/rok</text>
-            </svg>
-          </div>
-          <p class="src-line">Zdroj: Geyer et al. (2017), OECD (2022) via Our World in Data. <a href="https://ourworldindata.org/grapher/global-plastics-production" target="_blank">otevřít ↗</a></p>
-        </div>
-        <div class="col">
-          <div class="stat-row" style="flex-direction:column;">
-            <div class="stat"><b>230×</b><span>víc plastů než v roce 1950</span></div>
-            <div class="stat acc"><b>~57 kg</b><span>na každého člověka za rok (2019)</span></div>
-          </div>
-        </div>
-      </div>
-      <aside class="notes">Data OWID (global-plastics-production): 1950 2 Mt, 1970 35 Mt, 1990 120 Mt, 2000 213 Mt, 2010 313 Mt, 2019 460 Mt. 460 Mt / 7,7 mld. ≈ 60 kg. Novější odhady (Plastics Europe) jsou přes 400 Mt bez vláken. Pozor na definici (vlákna, aditiva ano/ne): různé zdroje uvádějí různá čísla. Dobrá ukázka pro studenty.</aside>
-    </section>
-
-    <!-- 4 divider -->
-    <section class="divider-slide">
-      <div class="num">01</div>
-      <h2>Od ropy k monomerům</h2>
-      <p>Petrochemie v kostce</p>
-      <aside class="notes">Čas: cca 15 minut. Z podkladu 10 jen principy, technické parametry v poznámkách.</aside>
-    </section>
-
-    <!-- 5 refinery and cracking -->
-    <section>
-      <div class="kicker">Z ropy na stavební kameny plastů</div>
-      <div class="diagram-wrap" style="padding:18px 24px;">
-        <svg viewBox="0 0 1080 230" role="img" aria-label="Ropa, destilace, primární benzín, parní krakování, ethylen a propylen, polymery">
-          <defs><marker id="c5" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="var(--primary)"/></marker></defs>
-          <g font-family="var(--font-body)">
-            <rect x="10" y="60" width="150" height="90" rx="12" fill="#3a3a3a"/><text x="85" y="100" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">Ropa</text><text x="85" y="126" text-anchor="middle" font-size="16" fill="#ddd">zemní plyn</text>
-            <rect x="200" y="60" width="180" height="90" rx="12" fill="var(--surface-2)"/><text x="290" y="100" text-anchor="middle" font-size="21" font-weight="700" fill="var(--ink)">Destilace</text><text x="290" y="126" text-anchor="middle" font-size="16" fill="var(--ink-muted)">dělení podle varu</text>
-            <rect x="420" y="60" width="180" height="90" rx="12" fill="var(--surface-2)"/><text x="510" y="100" text-anchor="middle" font-size="21" font-weight="700" fill="var(--ink)">Nafta, ethan</text><text x="510" y="126" text-anchor="middle" font-size="16" fill="var(--ink-muted)">surovina</text>
-            <rect x="640" y="50" width="200" height="110" rx="12" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2"/><text x="740" y="92" text-anchor="middle" font-size="21" font-weight="700" fill="var(--ink)">Parní krakování</text><text x="740" y="118" text-anchor="middle" font-size="16" fill="var(--ink-muted)">~850 °C, zlomek sekundy</text><text x="740" y="140" text-anchor="middle" font-size="16" fill="var(--ink-muted)">molekuly se „lámou“</text>
-            <rect x="880" y="20" width="190" height="70" rx="12" fill="var(--primary)"/><text x="975" y="62" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">ethylen C₂H₄</text>
-            <rect x="880" y="120" width="190" height="70" rx="12" fill="var(--primary)"/><text x="975" y="162" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">propylen C₃H₆</text>
-            <path d="M160,105 L195,105 M380,105 L415,105 M600,105 L635,105" stroke="var(--primary)" stroke-width="3" marker-end="url(#c5)"/>
-            <path d="M840,90 L875,62 M840,120 L875,150" stroke="var(--primary)" stroke-width="3" marker-end="url(#c5)"/>
-            <text x="540" y="215" text-anchor="middle" font-size="18" fill="var(--ink-soft)">Krakování je silně endotermní: teplo ze spalování paliva → velké emise CO₂</text>
-          </g>
-        </svg>
-      </div>
-      <div class="row" style="margin-top:16px;">
-        <div class="col"><div class="panel soft"><p class="prose tight" style="margin:0;"><b>Katalytické reformování:</b> z benzínu vznikají <b>aromáty</b> (benzen, toluen, xyleny) a vodík. Katalyzátor Pt–Re.</p></div></div>
-        <div class="col"><div class="panel soft"><p class="prose tight" style="margin:0;"><b>Fischer–Tropschova syntéza:</b> ze směsi CO + H₂ (syntézní plyn z uhlí, plynu nebo biomasy) se „staví“ uhlovodíky. Katalyzátor Co nebo Fe.</p></div></div>
-      </div>
-      <aside class="notes">Podklad 10: parní krakování 800–850 °C (až 1100 °C), milisekundy, pára snižuje tvorbu koksu; radikálový mechanismus; lehké suroviny (ethan) dávají hlavně ethylen, těžší i aromáty. Reformování: dehydrogenace cyklohexanů, cyklizace alkanů, izomerace; vedlejší produkt vodík. FT: (2n+1)H₂ + nCO → CₙH₂ₙ₊₂ + nH₂O, 150–350 °C, 2–3 MPa, silně exotermní. Historie (Peer et al. 2013): Německo za 2. světové války vyrobilo syntézou 23,4 Mt benzínu, ~1/3 válečné spotřeby; SASOL v JAR dodnes. FT je základ syntetických paliv (e-paliva, letecká paliva SAF). Chemický průmysl tvoří ~3 % antropogenních emisí CO₂ (podklad 10).</aside>
-    </section>
-
-    <!-- 6 monomers to products -->
-    <section>
-      <div class="kicker">Z monomerů ke každodenním výrobkům</div>
-      <table class="data-table">
-        <thead><tr><th>Základní látka</th><th>Polymer</th><th>Typické výrobky</th></tr></thead>
-        <tbody>
-          <tr><td><b>ethylen</b></td><td>PE (polyethylen), PVC, PET (přes ethylenglykol)</td><td>fólie, sáčky, trubky, okna, lahve</td></tr>
-          <tr><td><b>propylen</b></td><td>PP (polypropylen)</td><td>kelímky, nárazníky, víčka, rouška</td></tr>
-          <tr><td><b>benzen</b></td><td>PS (polystyren), polykarbonát, nylon</td><td>izolace, obaly, brýle, textil</td></tr>
-          <tr><td><b>butadien</b></td><td>syntetický kaučuk</td><td>pneumatiky</td></tr>
-          <tr><td><b>methanol</b></td><td>formaldehydové pryskyřice</td><td>lepidla do dřevotřísky</td></tr>
-        </tbody>
-      </table>
-      <p class="caption">Podle diagramu Petrochemicals Europe (2023). Na spodním okraji diagramu jsou nové suroviny: bio-ethanol, bio-nafta, pyrolýzní olej z recyklace, CO₂ + vodík.</p>
-      <aside class="notes">Ukažte poster Petrochemicals Europe (PDF Flowchart 2023). Upozorněte na spodní lištu se surovinami budoucnosti: bio ethanol, bio naphtha, pyrolysis oil / chemical recycling, CO₂ + hydrogen, bio methane. Stejný chemický průmysl, jiný zdroj uhlíku. Spojení s Přednáškou 4 (methanol z CO₂).</aside>
-    </section>
-
-    <!-- 7 critical claim -->
-    <section class="think-slide">
-      <div class="tag-label think">Ověř to</div>
-      <p class="question">„Petrochemikálie jsou obsaženy v 95 % všech vyráběných produktů.“ Komu tato věta slouží a jak byste ji ověřili?</p>
-      <p class="facilitate">Kdo to tvrdí (průmyslové sdružení)? Co znamená „obsaženy“ (stačí lepidlo, barva, obal)? Existuje primární zdroj s metodikou? Pravdivé tvrzení může být zároveň zavádějící.</p>
-      <aside class="notes">Citát z posteru Petrochemicals Europe. Tvrzení je pravděpodobně pravdivé v širokém smyslu (barvy, lepidla, obaly), ale bez metodiky ho ověřit nelze. Slouží k podpoře odvětví („jsme nepostradatelní“). Přesně tento postup (kdo, co přesně, primární zdroj, verdikt) chceme v projektu.</aside>
-    </section>
-
-    <!-- 8 divider -->
-    <section class="divider-slide">
-      <div class="num">02</div>
-      <h2>Polymery</h2>
-      <p>Dlouhé řetězce z malých molekul</p>
-      <aside class="notes">Čas: cca 12 minut.</aside>
-    </section>
-
-    <!-- 9 addition vs condensation -->
-    <section>
-      <div class="kicker">Jak se z monomerů staví řetězec</div>
-      <div class="row">
-        <div class="col">
-          <div class="chem-slide-panel">
-            <p class="prose tight"><b>Adiční polymerace</b>: dvojná vazba se „otevře“ a molekuly se spojí. Nic se neuvolní.</p>
-            <div class="formula" style="font-size:24px;">n CH₂=CH₂ → –[CH₂–CH₂]ₙ–</div>
-            <p class="prose tight" style="margin:0;">PE, PP, PVC, PS</p>
-          </div>
-        </div>
-        <div class="col">
-          <div class="chem-slide-panel" style="border-left-color:var(--accent);">
-            <p class="prose tight"><b>Kondenzační polymerace</b>: dvě různé molekuly se spojí a uvolní se malá molekula (voda).</p>
-            <div class="formula" style="font-size:22px;">kyselina + alkohol → ester + H₂O</div>
-            <p class="prose tight" style="margin:0;">PET, polyamidy (nylon), polyuretany</p>
-          </div>
-        </div>
-      </div>
-      <div class="panel soft" style="margin-top:20px;">
-        <p class="prose tight" style="margin:0;"><b>Proč to záleží pro recyklaci:</b> kondenzační polymery jdou chemicky „rozpojit“ zpět na monomery (např. PET). Řetězce PE a PP se rozpojit takto nedají, lze je jen roztavit, nebo tepelně rozložit (pyrolýza).</p>
-      </div>
-      <aside class="notes">PET: kyselina tereftalová + ethylenglykol → polyester + voda. Depolymerace PET (glykolýza, methanolýza, enzymaticky) je jedna z nejslibnějších cest chemické recyklace.</aside>
-    </section>
-
-    <!-- 10 types + codes -->
-    <section>
-      <div class="kicker">Typy plastů a recyklační kódy</div>
-      <div class="row">
-        <div class="col">
-          <div class="goal-list tight">
-            <div class="item"><span class="dot"></span><span><b>Termoplasty</b> (PE, PP, PET, PVC, PS): zahřátím měknou, dají se přetavit → recyklovatelné</span></div>
-            <div class="item"><span class="dot" style="background:var(--danger)"></span><span><b>Reaktoplasty</b> (epoxidy, polyuretanová pěna, pryskyřice): síťovaná struktura, nedají se přetavit</span></div>
-            <div class="item"><span class="dot" style="background:var(--accent)"></span><span><b>Elastomery</b> (pneumatiky): pružné, síťované vulkanizací</span></div>
-          </div>
-        </div>
-        <div class="col">
-          <table class="data-table" style="font-size:22px;">
-            <thead><tr><th>Kód</th><th>Plast</th><th>Příklad</th></tr></thead>
-            <tbody>
-              <tr><td>1</td><td>PET</td><td>lahve</td></tr>
-              <tr><td>2</td><td>HDPE</td><td>kanystry, lahve od drogerie</td></tr>
-              <tr><td>3</td><td>PVC</td><td>okna, trubky</td></tr>
-              <tr><td>4</td><td>LDPE</td><td>fólie, sáčky</td></tr>
-              <tr><td>5</td><td>PP</td><td>kelímky, víčka</td></tr>
-              <tr><td>6</td><td>PS</td><td>polystyren, tácky</td></tr>
-              <tr><td>7</td><td>ostatní</td><td>směsi, vrstvené obaly</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-      <aside class="notes">Kód říká, z čeho výrobek je, ne že se recykluje. V Semináři 5 studenti třídí vlastní obaly podle kódů. Přineste jich pár do výuky.</aside>
-    </section>
-
-    <!-- 11 polymer mix data -->
-    <section>
-      <div class="tag-label data">Data · výroba podle druhu polymeru (2019, Mt)</div>
-      <div class="hbars" style="grid-template-columns:330px 1fr 90px; margin-top:12px;">
-        <div class="lbl2">PP</div><div class="track"><div class="fill" style="width:100%"></div></div><div class="val2">73</div>
-        <div class="lbl2">vlákna (polyester, nylon…)</div><div class="track"><div class="fill" style="width:83%"></div></div><div class="val2">60</div>
-        <div class="lbl2">HDPE</div><div class="track"><div class="fill" style="width:76%"></div></div><div class="val2">56</div>
-        <div class="lbl2">LDPE, LLDPE</div><div class="track"><div class="fill" style="width:75%"></div></div><div class="val2">54</div>
-        <div class="lbl2">PVC</div><div class="track"><div class="fill" style="width:71%"></div></div><div class="val2">51</div>
-        <div class="lbl2">PET</div><div class="track"><div class="fill" style="width:34%"></div></div><div class="val2">25</div>
-        <div class="lbl2">PS</div><div class="track"><div class="fill" style="width:29%"></div></div><div class="val2">21</div>
-        <div class="lbl2">PUR</div><div class="track"><div class="fill" style="width:25%"></div></div><div class="val2">18</div>
-        <div class="lbl2">bioplasty</div><div class="track"><div class="fill" style="width:3.2%; background:var(--accent)"></div></div><div class="val2">2,3</div>
-      </div>
-      <p class="src-line">Zdroj: OECD Global Plastics Outlook via Our World in Data (plastic-production-polymer). Bez kategorie „ostatní“ (81 Mt).</p>
-      <aside class="notes">Bioplasty: 2,3 Mt z ~460 Mt, tedy přibližně 0,5 %. Navazuje T6. Polyolefiny (PE + PP) tvoří skoro polovinu všech plastů, a právě ty se nedají chemicky snadno depolymerovat.</aside>
-    </section>
-
-    <!-- 12 divider -->
-    <section class="divider-slide">
-      <div class="num">03</div>
-      <h2>Odpad a recyklace</h2>
-      <p>Kam plasty odcházejí</p>
-      <aside class="notes">Čas: cca 15 minut. Navazuje T5.</aside>
-    </section>
-
-    <!-- 13 fate -->
-    <section>
-      <div class="tag-label data">Data · co se stalo s plastovým odpadem světa (2019)</div>
-      <div class="stackbar" style="margin-top:14px;">
-        <div style="flex:49.2; background:var(--ink-muted)"><span class="sv">skládka 49 %</span></div>
-        <div style="flex:22.5; background:var(--danger)"><span class="sv">špatně nakládáno 22 %</span></div>
-        <div style="flex:19; background:var(--accent)"><span class="sv">spáleno 19 %</span></div>
-        <div style="flex:9.3; background:var(--primary)"><span class="sv">9 %</span></div>
-      </div>
-      <div class="stack-legend">
-        <div class="li2"><span class="sw" style="background:var(--primary)"></span>recyklováno 9 %</div>
-        <div class="li2"><span class="sw" style="background:var(--danger)"></span>volně v prostředí, otevřené skládky, pálení</div>
-      </div>
-      <div class="row" style="margin-top:24px;">
-        <div class="col">
-          <div class="hbars" style="grid-template-columns:200px 1fr 80px;">
-            <div class="lbl2">Čína</div><div class="track"><div class="fill" style="width:100%; background:var(--primary)"></div></div><div class="val2">12,8 %</div>
-            <div class="lbl2">Evropa</div><div class="track"><div class="fill" style="width:97%; background:var(--primary)"></div></div><div class="val2">12,4 %</div>
-            <div class="lbl2">svět</div><div class="track"><div class="fill" style="width:73%; background:var(--ink-muted)"></div></div><div class="val2">9,3 %</div>
-            <div class="lbl2">USA</div><div class="track"><div class="fill" style="width:35%; background:var(--ink-muted)"></div></div><div class="val2">4,5 %</div>
-          </div>
-          <p class="caption">Podíl recyklovaného odpadu podle regionu (2019).</p>
-        </div>
-        <div class="col">
-          <p class="src-line" style="margin-top:0;">353 Mt plastového odpadu. Zdroj: OECD Global Plastics Outlook via Our World in Data (plastic-fate, share-plastic-waste-recycled).</p>
-          <p class="prose tight">„Recyklováno“ = odesláno k recyklaci. Ztráty při třídění a zpracování se tu neodečítají.</p>
-        </div>
-      </div>
-      <aside class="notes">Data OWID (OECD): 2019 skládka 174 Mt, špatně nakládáno 79 Mt, spáleno 67 Mt, recyklováno 33 Mt. Evropa 12 %, tedy daleko od představy „u nás se všechno recykluje“. České statistiky třídění (EKO-KOM) měří, co se vytřídí, ne co se skutečně stane novým výrobkem. Přesně tohle rozlišení má T5 ověřit.</aside>
-    </section>
-
-    <!-- 14 routes -->
-    <section>
-      <div class="kicker">Tři cesty pro plastový odpad</div>
-      <div class="row">
-        <div class="col"><div class="compare-panel" style="height:100%"><h4>Mechanická recyklace</h4><p style="font-size:21px; line-height:1.45; margin:0;">Třídění → mytí → drcení → tavení → granulát.</p><p style="font-size:21px; line-height:1.45; margin:10px 0 0;"><b class="minus">−</b> každým přetavením se řetězce zkracují, vadí směsi a barviva. Často vzniká horší výrobek (downcycling).</p></div></div>
-        <div class="col"><div class="compare-panel" style="height:100%"><h4>Chemická recyklace</h4><p style="font-size:21px; line-height:1.45; margin:0;"><b>Depolymerace</b> (PET → monomery) nebo <b>pyrolýza</b> (bez kyslíku, ~500 °C → olej → parní krakování).</p><p style="font-size:21px; line-height:1.45; margin:10px 0 0;"><b class="minus">−</b> energie, zatím malé kapacity, výpočty „hmotnostní bilance“.</p></div></div>
-        <div class="col"><div class="compare-panel" style="height:100%"><h4>Energetické využití</h4><p style="font-size:21px; line-height:1.45; margin:0;">Spálení ve spalovně s výrobou tepla a elektřiny (ZEVO).</p><p style="font-size:21px; line-height:1.45; margin:10px 0 0;"><b class="minus">−</b> 1 kg PE → ~3 kg CO₂. Materiál je ztracen.</p></div></div>
-      </div>
-      <aside class="notes">CH₂ jednotka (14 g) → CO₂ (44 g), tedy 44/14 = 3,14 kg CO₂ na kg PE. V Semináři 5 se to počítá. Hmotnostní bilance (mass balance): pyrolýzní olej se smíchá s ropou v krakovací jednotce a výrobce pak „přiřadí“ recyklovaný podíl některým výrobkům. Fyzicky v nich recyklát být nemusí. Spalovny: od roku 2024 monitoring v EU ETS, o povinných povolenkách od 2028 rozhoduje EU (Blok 1, Přednáška 3).</aside>
-    </section>
-
-    <!-- 15 EU rules -->
-    <section>
-      <div class="kicker">Pravidla EU, která mění trh s plasty</div>
+      <div class="kicker">Kdo je IEA · Mezinárodní agentura pro energii</div>
       <div class="stat-row">
-        <div class="stat"><b>2024</b><span>víčka připevněná k lahvím (směrnice o jednorázových plastech)</span></div>
-        <div class="stat"><b>25 %</b><span>recyklátu v PET lahvích od 2025</span></div>
-        <div class="stat acc"><b>90 %</b><span>lahví má být odděleně sebráno do 2029</span></div>
-        <div class="stat"><b>2030</b><span>povinný podíl recyklátu ve všech plastových obalech (nařízení o obalech PPWR)</span></div>
+        <div class="stat"><b>1974</b><span>založena po ropné krizi 1973–74, aby zajistila bezpečnost dodávek ropy; sídlo v&nbsp;Paříži, při OECD</span></div>
+        <div class="stat"><b>32</b><span>členských zemí, 14 přidružených; Česko je členem od roku 2001</span></div>
+        <div class="stat"><b>180+</b><span>zemí, jejichž energetická data shromažďuje a&nbsp;zveřejňuje</span></div>
       </div>
-      <p class="prose tight" style="margin-top:24px;">Poptávka po kvalitním recyklátu roste rychleji než nabídka. Proto se o „recyklovaný obsah“ vedou spory a vznikají zálohové systémy.</p>
-      <aside class="notes">Směrnice (EU) 2019/904 (SUP): připevněná víčka od července 2024; 25 % recyklátu v PET lahvích od 2025, 30 % ve všech lahvích od 2030; odděleného sběru 77 % do 2025, 90 % do 2029. Nařízení (EU) 2025/40 (PPWR): minimální podíly recyklátu v plastových obalech od 2030 (např. 30 % u PET obalů citlivých na kontakt s potravinami, 35 % u ostatních). Ověřte aktuální podrobnosti, implementace probíhá.</aside>
-    </section>
-
-    <!-- 16 divider -->
-    <section class="divider-slide">
-      <div class="num">04</div>
-      <h2>Bioplasty a CO₂</h2>
-      <p>Jiný zdroj uhlíku</p>
-      <aside class="notes">Čas: cca 8 minut. Navazuje T6.</aside>
-    </section>
-
-    <!-- 17 bioplastics matrix -->
-    <section>
-      <div class="kicker">„Bio“ znamená dvě různé věci</div>
-      <div class="diagram-wrap">
-        <svg viewBox="0 0 900 380" role="img" aria-label="Matice: původ suroviny (fosilní, biologický) a rozložitelnost">
-          <g font-family="var(--font-body)">
-            <rect x="200" y="40" width="330" height="140" fill="var(--surface-2)"/>
-            <rect x="540" y="40" width="330" height="140" fill="var(--water-soft)"/>
-            <rect x="200" y="190" width="330" height="140" fill="var(--accent-soft)"/>
-            <rect x="540" y="190" width="330" height="140" fill="#DCEFE3"/>
-            <text x="365" y="25" text-anchor="middle" font-size="20" font-weight="700" fill="var(--ink-muted)">z ropy / plynu</text>
-            <text x="705" y="25" text-anchor="middle" font-size="20" font-weight="700" fill="var(--ink-muted)">z biomasy (bio-based)</text>
-            <text x="185" y="115" text-anchor="end" font-size="20" font-weight="700" fill="var(--ink-muted)">nerozložitelné</text>
-            <text x="185" y="265" text-anchor="end" font-size="20" font-weight="700" fill="var(--ink-muted)">rozložitelné</text>
-            <text x="365" y="105" text-anchor="middle" font-size="30" font-weight="700" fill="var(--ink)">PE, PP, PET</text>
-            <text x="365" y="140" text-anchor="middle" font-size="18" fill="var(--ink-soft)">běžné plasty</text>
-            <text x="705" y="105" text-anchor="middle" font-size="30" font-weight="700" fill="var(--ink)">bio-PE, bio-PET</text>
-            <text x="705" y="140" text-anchor="middle" font-size="18" fill="var(--ink-soft)">chemicky stejné jako běžné</text>
-            <text x="365" y="255" text-anchor="middle" font-size="30" font-weight="700" fill="var(--ink)">PBAT, PCL</text>
-            <text x="365" y="290" text-anchor="middle" font-size="18" fill="var(--ink-soft)">fosilní, ale rozložitelné</text>
-            <text x="705" y="255" text-anchor="middle" font-size="30" font-weight="700" fill="var(--ink)">PLA, PHA, škrob</text>
-            <text x="705" y="290" text-anchor="middle" font-size="18" fill="var(--ink-soft)">PLA jen v průmyslové kompostárně</text>
-          </g>
-        </svg>
+      <div class="row" style="margin-top:12px">
+        <div class="col"><div class="compare-panel" style="height:100%"><h4 style="color:var(--primary)">Čím se zabývá</h4><p>Bezpečnost dodávek energie (členové drží zásoby ropy na 90&nbsp;dní dovozu), energetická data, scénáře (<i>World Energy Outlook</i>), klimatické cíle a&nbsp;kritické suroviny.</p></div></div>
+        <div class="col"><div class="compare-panel" style="height:100%"><h4 style="color:var(--accent)">Jak s&nbsp;jejími čísly zacházet</h4><p>Je to <b>mezivládní organizace</b>, ne průmyslové sdružení, a&nbsp;její data jsou běžným primárním zdrojem. <b>Scénáře ale nejsou předpovědi</b>: ověřte rok, definici a&nbsp;to, o&nbsp;jaký scénář jde.</p></div></div>
       </div>
-      <aside class="notes">PLA (kyselina polymléčná) se vyrábí fermentací cukru nebo škrobu na kyselinu mléčnou a její polykondenzací. Rozkládá se v průmyslovém kompostu (~58 °C, norma EN 13432), ne na zahradě ani v moři. Bio-PE z cukrové třtiny (ethanol → ethylen) je chemicky totožný s PE: recykluje se s ním, nerozloží se. Tvrzení k ověření pro T6: „kompostovatelný sáček se v přírodě rozloží“.</aside>
+      <p class="src-line">Zdroj: IEA, <i>About</i>, <i>Membership</i>, <i>History</i>, iea.org/about (stav 12/2026).</p>
+      <aside class="notes">IEA (Mezinárodní agentura pro energii, International Energy Agency) vznikla v&nbsp;roce 1974 jako reakce na ropnou krizi 1973–74 a&nbsp;původně měla zajistit bezpečnost dodávek ropy; byla zřízena v&nbsp;rámci OECD. Kandidát na členství musí být členem OECD; podle webu IEA (Membership) je dnes 32 členských zemí, 14 přidružených a&nbsp;6 zemí ve fázi přistoupení. Česko je členem od roku 2001. Podmínkou členství jsou mj. zásoby ropy a/nebo ropných produktů odpovídající 90&nbsp;dnům čistého dovozu předchozího roku a&nbsp;program omezení spotřeby při krizi; společný nouzový mechanismus byl využit v&nbsp;letech 1991, 2005, 2011 a&nbsp;dvakrát po roce 2022. Dnešní poslání podle IEA: „shaping a&nbsp;secure, sustainable and affordable energy future for all“ včetně cílů Pařížské dohody. Energy Data Centre sbírá a&nbsp;zveřejňuje data z&nbsp;více než 180 zemí. Flagship publikace: Oil Market Report (od 1983), World Energy Outlook (každoročně od 1998), Energy Technology Perspectives; od roku 2021 Net Zero by 2050. Mandát byl rozšířen i&nbsp;na kritické suroviny a&nbsp;kovy pro čisté technologie (souvisí s&nbsp;přednáškami 1–3). Studentům řekněte: s&nbsp;IEA se v&nbsp;kurzu setkají znovu (T2 Kobalt a&nbsp;nikl, T4 CCUS, projekty) a&nbsp;je to ukázka primárního zdroje. Kritické myšlení: IEA je mezivládní organizace financovaná členskými státy; její scénáře (např. politiky vlád vs. cesta k&nbsp;nulovým emisím) jsou modelové varianty, ne předpovědi. Licence obsahu: u&nbsp;publikací, které používáme (Future of Petrochemicals, Oil 2025), je uvedena CC BY 4.0; obecné podmínky na iea.org/terms jsem neověřila.</aside>
     </section>
 
-    <!-- 18 CO2 polymers -->
+    <!-- 4 why it matters -->
     <section>
-      <div class="kicker">Polymery z CO₂</div>
+      <div class="kicker">Proč to manažera udržitelnosti zajímá</div>
+      <div class="stat-row">
+        <div class="stat"><b>15,8&nbsp;%</b><span>světové spotřeby ropy v&nbsp;roce 2024 slouží jako surovina pro petrochemii, ne jako palivo (2030: 17,4&nbsp;%)</span></div>
+        <div class="stat warn"><b>~&nbsp;3/4</b><span>růstu spotřeby ropy v&nbsp;roce 2024 připadly na petrochemii (plasty, syntetická vlákna)</span></div>
+        <div class="stat"><b>1&nbsp;z&nbsp;6</b><span>barelů ropy spotřebuje v&nbsp;roce 2030 výroba polymerů a&nbsp;vláken (18,4&nbsp;mil. barelů denně)</span></div>
+      </div>
+      <div class="example-panel mt">
+        <p class="prose tight mb0">Elektromobil nepotřebuje benzín, ale potřebuje plasty, pryž, lepidla a&nbsp;izolace. <b>Petrochemie je část spotřeby ropy, kterou elektrifikace dopravy neodstraní.</b> Chemie je největší průmyslový spotřebitel energie a&nbsp;třetí největší průmyslový zdroj přímých emisí CO₂ (po oceli a&nbsp;cementu).</p>
+      </div>
+      <p class="src-line">Zdroj: IEA (2025), <i>Oil 2025: Analysis and forecast to 2030</i>, s.&nbsp;7, 16, 29, CC BY 4.0; IEA (2023), <i>Chemicals</i>, Tracking Clean Energy Progress.</p>
+      <aside class="notes">IEA Oil 2025 (červen 2025), s.&nbsp;29: „Rising use of oil products as raw materials for the production of plastics and synthetic fibres cemented petrochemical’s dominance of overall oil demand growth in 2024, accounting for about three-quarters of net growth … petrochemical feedstocks’ share of total oil consumption rising from 15.8% last year, to 17.4% by 2030. Reaching 18.4&nbsp;mb/d by the end of the forecast period, feedstock demand will be 2.1&nbsp;mb/d above 2024 levels – split across naphtha (10.2&nbsp;mb/d) and LPG/ethane (8.2&nbsp;mb/d).“ S.&nbsp;7 a&nbsp;16: „production of polymers and synthetic fibres will require 18.4&nbsp;mb/d of oil by 2030, or more than one in every six barrels.“ Spotřeba ropy pro spalování (bez petrochemických surovin a&nbsp;biopaliv) může podle IEA vrcholit už kolem roku 2027. IEA (2023), Chemicals: chemický sektor je největším průmyslovým spotřebitelem energie a&nbsp;třetím největším průmyslovým zdrojem přímých emisí CO₂; přímé emise z&nbsp;výroby základních chemikálií (ethylen, propylen, aromáty, methanol, amoniak) činily 925&nbsp;Mt CO₂ v&nbsp;roce 2021. Pozor na srovnání se starší studií IEA (2018), která uváděla 12&nbsp;% ropy jako surovinu a&nbsp;~1,5&nbsp;Gt CO₂ za celý chemický sektor v&nbsp;roce 2017: jiné vymezení (celý sektor vs. jen základní chemikálie, jiná metodika). Čísla nesrovnávejte jako časovou řadu. Novější hodnoty emisí jsou v&nbsp;grafu IEA „CO₂ emissions from chemicals, 2015–2024“ (data World Energy Outlook 2025) na iea.org/energy-system/industry/chemicals.</aside>
+    </section>
+
+    <!-- 4 OWID production -->
+    <section>
+      <div class="tag-label data">Data · světová výroba plastů 1950–2019</div>
+      <div class="row">
+        <div class="col" style="flex:1.55">
+          <img class="fig" src="obrázky/global-plastics-production.png" alt="Graf Our World in Data: světová výroba plastů (pryskyřice a vlákna) roste z 2 milionů tun v roce 1950 na 460 milionů tun v roce 2019; viditelné poklesy kolem roku 1974 a 2008">
+        </div>
+        <div class="col">
+          <div class="stat" style="margin-bottom:14px"><b>460&nbsp;Mt</b><span>v&nbsp;roce 2019, ~230× víc než v&nbsp;roce 1950</span></div>
+          <div class="task-panel" style="padding:20px 26px">
+            <p class="prose small mb0"><b>Čtení grafu:</b> Najděte dva poklesy výroby. Kdy nastaly a&nbsp;čím byste je vysvětlili?</p>
+          </div>
+        </div>
+      </div>
+      <p class="src-line">Zdroj: Geyer, Jambeck, Law (2017), <i>Sci. Adv.</i> 3:&nbsp;e1700782; OECD (2022) <i>Global Plastics Outlook</i>; via Our World in Data, CC BY. <a href="https://ourworldindata.org/grapher/global-plastics-production" target="_blank">otevřít ↗</a></p>
+      <aside class="notes">Data OWID: 1950 2&nbsp;Mt, 1970 35&nbsp;Mt, 1990 120&nbsp;Mt, 2000 213&nbsp;Mt, 2010 313&nbsp;Mt, 2019 460&nbsp;Mt (pryskyřice + vlákna). Odpověď na otázku: (1) <b>1974–1975</b>: první ropná krize (cena ropy se v&nbsp;letech 1973–74 zhruba zčtyřnásobila) a&nbsp;následná recese; (2) <b>2008–2009</b>: globální finanční krize, kdy prudce klesla výroba aut, stavebnictví a&nbsp;spotřebního zboží. Obě vysvětlení jsou časovou shodou, ne důkazem; graf příčinu neuvádí. Pointa: výroba plastů kopíruje hospodářský cyklus a&nbsp;cenu ropy, ze které vzniká. Plastics Europe ve zprávě Plastics – the Facts 2009 uvádí pokles světové výroby z&nbsp;~260&nbsp;Mt (2007) na ~245&nbsp;Mt (2008) v&nbsp;jiném vymezení (bez vláken); před citováním ve výuce ověřte. Dobrá ukázka, že různé zdroje mají různé definice (vlákna, aditiva, recyklát ano/ne).</aside>
+    </section>
+
+    <!-- 5 data task per capita -->
+    <section>
+      <div class="tag-label data">Datová úloha · 5&nbsp;minut ve dvojicích</div>
+      <h3 class="title">Kdo spotřebuje nejvíc plastů a&nbsp;kolik by přibylo?</h3>
+      <div class="row">
+        <div class="col" style="flex:1.35">
+          <img class="fig short" src="obrázky/iea-2018-plasty-na-obyvatele.png" alt="Sloupcový graf IEA: spotřeba hlavních plastů na obyvatele v roce 2015 v kg; Korea a Kanada asi 98, Saúdská Arábie 87, USA 81, západní Evropa 62, Japonsko 54, Čína 45, Mexiko 33, Brazílie 27, Indie 9, Afrika 5">
+          <p class="src-line">IEA (2018), Fig. ES.2, podle METI (2016). Spotřeba hlavních termoplastů na obyvatele, 2015, kg. Bez vláken a&nbsp;reaktoplastů.</p>
+        </div>
+        <div class="col">
+          <div class="task-panel sm">
+            <ol>
+              <li>Kolikrát víc plastů spotřebuje USA na osobu než Indie? Korea než Afrika?</li>
+              <li>Indie (1,31&nbsp;mld. lidí) dosáhne úrovně Číny. Kolik Mt ročně přibude? Kolikrát je to víc než celá spotřeba USA (0,32&nbsp;mld. lidí)?</li>
+              <li>Co z&nbsp;toho plyne pro poptávku po plastech a&nbsp;ropě?</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+      <aside class="notes">Úloha pracuje s&nbsp;jedním zdrojem a&nbsp;jednou definicí (spotřeba hlavních termoplastů na obyvatele, 2015), takže jde o&nbsp;čistě datovou úlohu: čtení sloupcového grafu, poměr a&nbsp;přepočet na populaci. Hodnoty z&nbsp;grafu jsou odečtené (USA ~81, Indie ~9,5, Korea ~98, Afrika ~5, Čína ~45&nbsp;kg). Počet obyvatel 2015: Indie 1,31&nbsp;mld., USA 0,32&nbsp;mld. (UN World Population Prospects). Záměrně se zde nesrovnává s&nbsp;celosvětovým průměrem z&nbsp;předchozího slidu (460&nbsp;Mt / 7,7&nbsp;mld. ≈ 60&nbsp;kg): OWID zahrnuje všechny polymery a&nbsp;vlákna a&nbsp;jde o&nbsp;výrobu v&nbsp;roce 2019, IEA jen hlavní termoplasty, spotřebu a&nbsp;rok 2015, čísla proto nejsou přímo srovnatelná. Řešení na dalším slidu.</aside>
+    </section>
+
+    <!-- 6 solution -->
+    <section>
+      <div class="kicker">Řešení · plasty na obyvatele</div>
       <div class="row">
         <div class="col">
-          <div class="chem-slide-panel">
-            <p class="prose tight">CO₂ + epoxid → <b>polykarbonátové polyoly</b> → polyuretanové pěny (matrace, izolace).</p>
-            <p class="prose tight" style="margin:0;">Část fosilní suroviny nahradí CO₂ (u některých produktů do ~20 % hmotnosti). Vyrábí se průmyslově v Německu.</p>
+          <div class="answer-panel">
+            <p><b>1.</b> USA ÷ Indie = 81 ÷ 9,5 ≈ <b>8,5×</b><br>Korea ÷ Afrika = 98 ÷ 5 ≈ <b>20×</b></p>
+            <p><b>2.</b> Indie: (45 − 9,5)&nbsp;kg × 1,31&nbsp;mld. ≈ <b>47&nbsp;Mt</b> ročně<br>USA celkem: 81&nbsp;kg × 0,32&nbsp;mld. ≈ <b>26&nbsp;Mt</b><br>Přírůstek je <b>~1,8× celá spotřeba USA</b></p>
           </div>
         </div>
         <div class="col">
           <div class="example-panel">
-            <p class="prose tight">Uhlík zůstává v produktu <b>10–100 let</b>, déle než v palivech (Přednáška 4).</p>
-            <p class="prose tight" style="margin:0;">Ale: objemy jsou malé a na konci života pěna často skončí ve spalovně.</p>
+            <p class="prose tight"><b>3.</b> Poptávku táhnou lidnaté země s&nbsp;dnes nízkou spotřebou. IEA: úspory a&nbsp;recyklace v&nbsp;Evropě, Japonsku a&nbsp;Koreji ji <b>nevyváží</b>.</p>
+            <p class="prose tight mb0"><b>Opatrně:</b> jde o&nbsp;jeden rok (2015) a&nbsp;průměr na osobu, který skrývá rozdíly uvnitř zemí.</p>
           </div>
         </div>
       </div>
-      <aside class="notes">Ramirez-Corredores (2024): Bayer/Covestro kopolymerace epoxidů a CO₂ (zinkové katalyzátory). Obchodní název cardyon. Spojení s Přednáškou 4 a s cirkulární ekonomikou: CCU má smysl hlavně u dlouho žijících materiálů, a jen pokud se materiál na konci života recykluje.</aside>
+      <aside class="notes">1) 81 / 9,5 = 8,5; 98 / 5 = ~20 (IEA v&nbsp;textu: „up to 20 times as much plastic … as developing economies“). 2) (45 − 9,5) × 1,31×10⁹ = 4,65×10¹⁰&nbsp;kg ≈ 47&nbsp;Mt; USA 81 × 0,32×10⁹ = 2,6×10¹⁰&nbsp;kg = 26&nbsp;Mt; 47 / 26 ≈ 1,8. 3) IEA (2018): úsilí o&nbsp;recyklaci a&nbsp;omezení jednorázových plastů, vedené Evropou, Japonskem a&nbsp;Koreou, „will be far outweighed by the sharp increase in developing economies of plastic consumption (as well as its disposal)“. Návaznost: slide 4 (petrochemie jako hlavní zdroj růstu poptávky po ropě) a&nbsp;seminární úlohy. Studenti mohou namítnout, že Indie nemusí dosáhnout úrovně Číny; je to scénář pro řádový odhad, ne předpověď. Odkaz na projekt: u&nbsp;každého čísla se ptát na rok, jednotku a&nbsp;definici (zde: jen hlavní termoplasty, zdánlivá spotřeba).</aside>
     </section>
 
-    <!-- 19 summary -->
+    <!-- 7 divider -->
+    <section class="divider-slide">
+      <div class="num">01</div>
+      <h2>Zdroje uhlíku a&nbsp;petrochemie</h2>
+      <p>Z&nbsp;ropy, plynu a&nbsp;uhlí na stavební kameny plastů</p>
+      <aside class="notes">Čas: cca 35&nbsp;minut včetně dvou výpočtů. Technické podrobnosti (konstrukce pecí, dekoksování) jsou v&nbsp;poznámkách, ve výkladu jen princip.</aside>
+    </section>
+
+    <!-- 8 sources of carbon / IEA energy vs CO2 -->
+    <section>
+      <div class="tag-label data">Data · energie a&nbsp;přímé emise CO₂ průmyslu (2017)</div>
+      <div>
+        <div>
+          <img class="fig" style="max-height:300px" src="obrázky/iea-2018-energie-a-co2-odvetvi.png" alt="Graf IEA: konečná spotřeba energie (sloupce, Mtoe) a přímé emise CO2 (body, Mt) podle odvětví v roce 2017; chemie má nejvyšší spotřebu energie asi 1 170 Mtoe, ale menší emise asi 1 600 Mt než ocel asi 2 000 Mt a cement asi 2 200 Mt">
+          <p class="src-line" style="margin:4px 0 10px">IEA (2018), Fig. ES.5. Sloupce: konečná spotřeba energie včetně surovin (Mtoe, levá osa), body: přímé emise CO₂ (Mt/rok, pravá osa).</p>
+        </div>
+        <div>
+          <div class="goal-list tight" style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:18px">
+            <div class="item"><span class="dot"></span><span>Chemie spotřebuje nejvíc energie, ale <b>polovina je surovina</b>: uhlík se stane součástí výrobku.</span></div>
+            <div class="item"><span class="dot" style="background:var(--water)"></span><span>~90&nbsp;% surovin chemie pochází z&nbsp;<b>ropy a&nbsp;plynu</b>, zbytek z&nbsp;uhlí a&nbsp;biomasy.</span></div>
+            <div class="item"><span class="dot" style="background:var(--accent)"></span><span>CO₂ z&nbsp;uhlíku v&nbsp;plastu vznikne <b>až na konci života</b> výrobku (spálení).</span></div>
+          </div>
+        </div>
+      </div>
+      <aside class="notes">IEA (2018): „Chemicals produced from oil and gas make up around 90% of all raw materials … About half of the petrochemical sector’s energy consumption consists of fuels used as raw materials.“ Graf vysvětluje paradox: chemie má nejvyšší „spotřebu energie“, protože se do ní počítá ropa a&nbsp;plyn použité jako surovina. Proto emituje méně než ocel a&nbsp;cement. Tuto „odloženou“ emisi uvidíme v&nbsp;seminární úloze B (spálení kelímku). Pozor na jednotku: Mtoe = milion tun ropného ekvivalentu (~41,9&nbsp;PJ).</aside>
+    </section>
+
+    <!-- 9 IEA feedstock map -->
+    <section>
+      <div class="tag-label data">Data · suroviny chemie a&nbsp;základní chemikálie podle regionů</div>
+      <div class="row">
+        <div class="col" style="flex:2.4">
+          <img class="fig" style="max-height:480px" src="obrázky/iea-2018-suroviny-podle-regionu.png" alt="Mapa IEA: koláčové grafy surovin (ethan, nafta, jiná ropa, zemní plyn, uhlí) a vyrobených základních chemikálií (HVC, amoniak, methanol) podle regionů; Asie 251 Mtoe surovin a 326 Mt chemikálií s velkým podílem uhlí, Evropa 84 Mtoe převážně nafta, Severní Amerika 76 Mtoe převážně ethan">
+        </div>
+        <div class="col">
+          <div class="goal-list tight">
+            <div class="item"><span class="dot"></span><span><b>Evropa:</b> hlavně nafta (primární benzín) z&nbsp;ropy</span></div>
+            <div class="item"><span class="dot" style="background:var(--water)"></span><span><b>USA, Blízký východ:</b> levný ethan ze zemního plynu</span></div>
+            <div class="item"><span class="dot" style="background:var(--ink-muted)"></span><span><b>Čína:</b> významný podíl uhlí</span></div>
+          </div>
+          <p class="prose small mt"><b>HVC</b> (<i>high-value chemicals</i>): ethylen, propylen, butadien a&nbsp;aromáty BTX.</p>
+        </div>
+      </div>
+      <p class="src-line">IEA (2018), Fig. ES.4 (data IFA 2018). Velikost koláče odpovídá množství (Mtoe surovin, Mt chemikálií).</p>
+      <aside class="notes">Navazuje na loňský slide „Spotřeba primárních surovin a&nbsp;chemická výroba“. IEA (2018): USA mají ~40&nbsp;% světové kapacity výroby z&nbsp;ethanu (díky břidlicovému plynu); Čína a&nbsp;Evropa mají každá ~čtvrtinu kapacity výroby HVC z&nbsp;nafty; čínský uhelný chemický průmysl (methanol → olefiny) rychle roste. Manažerská pointa: dostupnost suroviny určuje náklady a&nbsp;konkurenceschopnost; evropská chemie je závislá na dovozu ropy a&nbsp;na ceně plynu (viz energetická krize 2022). Termín „nafta“ v&nbsp;petrochemii = anglicky <i>naphtha</i>, česky primární benzín, nezaměňovat s&nbsp;motorovou naftou.</aside>
+    </section>
+
+    <!-- 10 refinery -->
+    <section>
+      <div class="kicker">Rafinerie · ropa se nejdřív dělí destilací</div>
+      <div class="diagram-wrap tight">
+        <svg viewBox="0 0 1050 390" role="img" aria-label="Schéma atmosférické destilace ropy: ropa po odsolení a ohřevu na asi 360 stupňů vstupuje do kolony; shora odchází plyny, primární benzín, petrolej, plynový olej, ze spodu mazut, který jde na vakuovou destilaci">
+          <defs><marker id="a10" viewBox="0 0 10 10" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="var(--ink-soft)"/></marker></defs>
+          <g font-family="var(--font-body)">
+            <rect x="10" y="150" width="150" height="80" rx="12" fill="var(--ink)"/>
+            <text x="85" y="185" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">ropa</text>
+            <text x="85" y="214" text-anchor="middle" font-size="20" fill="#fff">odsolení</text>
+            <rect x="195" y="150" width="150" height="80" rx="12" fill="var(--danger)"/>
+            <text x="270" y="185" text-anchor="middle" font-size="23" font-weight="700" fill="#fff">pec</text>
+            <text x="270" y="214" text-anchor="middle" font-size="20" fill="#fff">~360&nbsp;°C</text>
+            <path d="M162,190 L191,190" stroke="var(--ink-soft)" stroke-width="4" marker-end="url(#a10)"/>
+            <path d="M347,250 L405,250" stroke="var(--ink-soft)" stroke-width="4" marker-end="url(#a10)"/>
+            <path d="M345,190 L375,190 L375,250" stroke="var(--ink-soft)" stroke-width="4" fill="none"/>
+            <!-- column -->
+            <rect x="410" y="10" width="110" height="370" rx="40" fill="var(--surface-2)" stroke="var(--ink-muted)" stroke-width="3"/>
+            <g stroke="var(--ink-muted)" stroke-width="2" stroke-dasharray="6 6">
+              <line x1="420" y1="85" x2="510" y2="85"/><line x1="420" y1="160" x2="510" y2="160"/><line x1="420" y1="235" x2="510" y2="235"/><line x1="420" y1="305" x2="510" y2="305"/>
+            </g>
+            <text x="465" y="200" text-anchor="middle" font-size="20" fill="var(--ink-soft)" transform="rotate(-90 465 200)">kolona</text>
+            <text x="465" y="58" text-anchor="middle" font-size="20" fill="var(--water)" font-weight="700">chladněji</text>
+            <text x="465" y="345" text-anchor="middle" font-size="20" fill="var(--danger)" font-weight="700">tepleji</text>
+            <!-- fractions -->
+            <g font-size="22">
+              <path d="M522,50 L575,50" stroke="var(--ink-soft)" stroke-width="3" marker-end="url(#a10)"/>
+              <rect x="580" y="22" width="460" height="58" rx="10" fill="var(--surface)" stroke="var(--line)" stroke-width="2"/>
+              <text x="596" y="49" font-weight="700" fill="var(--ink)">plyny C₁–C₄</text><text x="1028" y="49" text-anchor="end" fill="var(--ink-soft)">do ~30&nbsp;°C</text>
+              <text x="596" y="72" font-size="20" fill="var(--ink-soft)">topný plyn, LPG (propan, butan)</text>
+
+              <path d="M522,122 L575,122" stroke="var(--ink-soft)" stroke-width="3" marker-end="url(#a10)"/>
+              <rect x="580" y="94" width="460" height="58" rx="10" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="3"/>
+              <text x="596" y="121" font-weight="700" fill="var(--ink)">primární benzín (nafta)</text><text x="1028" y="121" text-anchor="end" fill="var(--ink-soft)">30–180&nbsp;°C</text>
+              <text x="596" y="144" font-size="20" fill="var(--ink-soft)">→ parní krakování, katalytické reformování</text>
+
+              <path d="M522,194 L575,194" stroke="var(--ink-soft)" stroke-width="3" marker-end="url(#a10)"/>
+              <rect x="580" y="166" width="460" height="58" rx="10" fill="var(--surface)" stroke="var(--line)" stroke-width="2"/>
+              <text x="596" y="193" font-weight="700" fill="var(--ink)">petrolej</text><text x="1028" y="193" text-anchor="end" fill="var(--ink-soft)">150–250&nbsp;°C</text>
+              <text x="596" y="216" font-size="20" fill="var(--ink-soft)">letecké palivo</text>
+
+              <path d="M522,266 L575,266" stroke="var(--ink-soft)" stroke-width="3" marker-end="url(#a10)"/>
+              <rect x="580" y="238" width="460" height="58" rx="10" fill="var(--surface)" stroke="var(--line)" stroke-width="2"/>
+              <text x="596" y="265" font-weight="700" fill="var(--ink)">plynový olej</text><text x="1028" y="265" text-anchor="end" fill="var(--ink-soft)">200–360&nbsp;°C</text>
+              <text x="596" y="288" font-size="20" fill="var(--ink-soft)">motorová nafta, topný olej</text>
+
+              <path d="M522,338 L575,338" stroke="var(--ink-soft)" stroke-width="3" marker-end="url(#a10)"/>
+              <rect x="580" y="310" width="460" height="68" rx="10" fill="var(--surface)" stroke="var(--line)" stroke-width="2"/>
+              <text x="596" y="337" font-weight="700" fill="var(--ink)">mazut (zbytek)</text><text x="1028" y="337" text-anchor="end" fill="var(--ink-soft)">nad 360&nbsp;°C</text>
+              <text x="596" y="364" font-size="20" fill="var(--ink-soft)">→ vakuová destilace: oleje, asfalt</text>
+            </g>
+          </g>
+        </svg>
+      </div>
+      <p class="src-line">Překresleno a&nbsp;zjednodušeno podle: Blažek, Rábl (2006), <i>Základy zpracování a&nbsp;využití ropy</i>, VŠCHT Praha. Teplotní rozmezí jsou orientační, frakce se překrývají.</p>
+      <aside class="notes">Destilace je fyzikální dělení podle teploty varu; chemie molekul se nemění. Ropa se nejdřív odsoluje (soli by způsobovaly korozi a&nbsp;otravu katalyzátorů), ohřeje v&nbsp;trubkové peci na ~350–370&nbsp;°C a&nbsp;vstupuje do atmosférické kolony. Zbytek (mazut) se dělí ve vakuu, protože při vyšší teplotě by se molekuly rozkládaly. Pro petrochemii je důležitý <b>primární benzín</b> (anglicky naphtha, v&nbsp;evropské praxi „nafta“): hlavní surovina krakování v&nbsp;Evropě. Pozor na záměnu s&nbsp;motorovou naftou (plynový olej). Ke studiu: oenergetice.cz, seriál Zpracování ropy (uveden v&nbsp;loňské přednášce). Hranice frakcí se v&nbsp;literatuře liší o&nbsp;desítky °C.</aside>
+    </section>
+
+    <!-- 11 steam cracking scheme -->
+    <section>
+      <div class="kicker">Parní krakování · z&nbsp;velkých molekul malé</div>
+      <div class="diagram-wrap tight">
+        <svg viewBox="0 0 1050 330" role="img" aria-label="Schéma parního krakování: surovina a pára vstupují do pece, plyn se rychle zchladí, stlačí a vysuší, pak se dělí za nízkých teplot na ethylen, propylen, C4 frakci, pyrolýzní benzín a vodík s methanem; nezreagovaný ethan se vrací do pece">
+          <defs><marker id="a11" viewBox="0 0 10 10" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="var(--ink-soft)"/></marker></defs>
+          <g font-family="var(--font-body)">
+            <path d="M960,62 L960,28 L320,28 L320,58" stroke="var(--water)" stroke-width="4" fill="none" marker-end="url(#a11)"/>
+            <text x="640" y="20" text-anchor="middle" font-size="20" fill="var(--water)">nezreagovaný ethan a&nbsp;propan zpět do pece</text>
+
+            <rect x="10" y="62" width="180" height="110" rx="14" fill="var(--ink)"/>
+            <text x="100" y="105" text-anchor="middle" font-size="23" font-weight="700" fill="#fff">surovina</text>
+            <text x="100" y="135" text-anchor="middle" font-size="21" fill="#fff">+ vodní pára</text>
+            <text x="100" y="160" text-anchor="middle" font-size="19" fill="#fff" opacity=".9">ethan / nafta</text>
+
+            <rect x="225" y="62" width="190" height="110" rx="14" fill="var(--danger)"/>
+            <text x="320" y="100" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">pec</text>
+            <text x="320" y="130" text-anchor="middle" font-size="21" fill="#fff">800–850&nbsp;°C</text>
+            <text x="320" y="157" text-anchor="middle" font-size="21" fill="#fff">desetiny sekundy</text>
+
+            <rect x="450" y="62" width="160" height="110" rx="14" fill="var(--water)"/>
+            <text x="530" y="110" text-anchor="middle" font-size="23" font-weight="700" fill="#fff">rychlé</text>
+            <text x="530" y="140" text-anchor="middle" font-size="23" font-weight="700" fill="#fff">zchlazení</text>
+
+            <rect x="645" y="62" width="170" height="110" rx="14" fill="var(--surface-2)" stroke="var(--ink-muted)" stroke-width="2"/>
+            <text x="730" y="110" text-anchor="middle" font-size="22" font-weight="700" fill="var(--ink)">komprese,</text>
+            <text x="730" y="140" text-anchor="middle" font-size="22" font-weight="700" fill="var(--ink)">sušení</text>
+
+            <rect x="850" y="62" width="190" height="110" rx="14" fill="var(--primary)"/>
+            <text x="945" y="100" text-anchor="middle" font-size="23" font-weight="700" fill="#fff">dělení</text>
+            <text x="945" y="130" text-anchor="middle" font-size="20" fill="#fff">destilace za</text>
+            <text x="945" y="155" text-anchor="middle" font-size="20" fill="#fff">nízkých teplot</text>
+
+            <path d="M192,117 L221,117" stroke="var(--ink-soft)" stroke-width="4" marker-end="url(#a11)"/>
+            <path d="M417,117 L446,117" stroke="var(--ink-soft)" stroke-width="4" marker-end="url(#a11)"/>
+            <path d="M612,117 L641,117" stroke="var(--ink-soft)" stroke-width="4" marker-end="url(#a11)"/>
+            <path d="M817,117 L846,117" stroke="var(--ink-soft)" stroke-width="4" marker-end="url(#a11)"/>
+
+            <path d="M945,174 L945,205 L95,205" stroke="var(--ink-soft)" stroke-width="3" fill="none"/>
+            <g stroke="var(--ink-soft)" stroke-width="3">
+              <path d="M95,205 L95,236" marker-end="url(#a11)"/><path d="M300,205 L300,236" marker-end="url(#a11)"/><path d="M505,205 L505,236" marker-end="url(#a11)"/><path d="M730,205 L730,236" marker-end="url(#a11)"/><path d="M945,205 L945,236" marker-end="url(#a11)"/>
+            </g>
+            <g font-size="22" font-weight="700">
+              <rect x="10" y="240" width="170" height="80" rx="12" fill="var(--accent)"/><text x="95" y="275" text-anchor="middle" fill="#fff">ethylen</text><text x="95" y="304" text-anchor="middle" font-size="20" font-weight="400" fill="#fff">C₂H₄</text>
+              <rect x="215" y="240" width="170" height="80" rx="12" fill="var(--accent)"/><text x="300" y="275" text-anchor="middle" fill="#fff">propylen</text><text x="300" y="304" text-anchor="middle" font-size="20" font-weight="400" fill="#fff">C₃H₆</text>
+              <rect x="420" y="240" width="170" height="80" rx="12" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2"/><text x="505" y="275" text-anchor="middle" fill="var(--ink)">frakce C₄</text><text x="505" y="304" text-anchor="middle" font-size="20" font-weight="400" fill="var(--ink-soft)">butadien</text>
+              <rect x="625" y="240" width="210" height="80" rx="12" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2"/><text x="730" y="275" text-anchor="middle" fill="var(--ink)">pyrolýzní benzín</text><text x="730" y="304" text-anchor="middle" font-size="20" font-weight="400" fill="var(--ink-soft)">aromáty</text>
+              <rect x="870" y="240" width="170" height="80" rx="12" fill="var(--surface-2)" stroke="var(--ink-muted)" stroke-width="2"/><text x="955" y="275" text-anchor="middle" fill="var(--ink)">H₂ + CH₄</text><text x="955" y="304" text-anchor="middle" font-size="20" font-weight="400" fill="var(--ink-soft)">palivo pece</text>
+            </g>
+          </g>
+        </svg>
+      </div>
+      <p class="src-line">Překresleno a&nbsp;zjednodušeno podle schématu ethylenové jednotky; podmínky: Zimmermann, Walzl (2009), <i>Ethylene</i>, Ullmann’s Encyclopedia of Industrial Chemistry.</p>
+      <aside class="notes">Parní krakování (pyrolýza uhlovodíků s&nbsp;vodní párou) je největší objemový proces petrochemie. Surovina se smíchá s&nbsp;párou (0,3–0,5&nbsp;kg páry na kg suroviny); pára snižuje parciální tlak uhlovodíků a&nbsp;tím omezuje vedlejší reakce a&nbsp;tvorbu koksu. Ohřev v&nbsp;trubkách pece na 800–850&nbsp;°C (stěna trubek až ~1&nbsp;100&nbsp;°C), doba zdržení řádově 0,1–0,5&nbsp;s, tlak blízký atmosférickému, bez přístupu vzduchu. Po výstupu se plyn během milisekund zchladí (quench), aby se reakce zastavily. Pak komprese, odstranění kyselých plynů a&nbsp;vody a&nbsp;dělení destilací za nízkých teplot (demethanizér až kolem −100&nbsp;°C). Vodík a&nbsp;methan se většinou spalují v&nbsp;peci, ethan a&nbsp;propan se recyklují. Koks se usazuje na stěnách trubek, pece se pravidelně dekoksují (vypálení vzduchem a&nbsp;párou). Technické detaily nejsou pro zkoušku.</aside>
+    </section>
+
+    <!-- 12 cracking chemistry -->
+    <section>
+      <div class="kicker">Parní krakování · chemie a&nbsp;výtěžky</div>
+      <div class="row">
+        <div class="col">
+          <div class="chem-slide-panel" style="padding:20px 28px">
+            <p class="prose small" style="margin-bottom:6px"><b>Radikálový mechanismus</b> (příklad ethanu):</p>
+            <div class="formula eq">CH₃–CH₃ → 2&nbsp;•CH₃ &nbsp;<span class="lab">štěpení C–C</span><br>•CH₃ + C₂H₆ → CH₄ + •C₂H₅<br>•C₂H₅ → CH₂=CH₂ + H•<br>H• + C₂H₆ → H₂ + •C₂H₅</div>
+            <p class="prose small" style="margin:12px 0 6px"><b>Celkově:</b></p>
+            <div class="formula eq">C₂H₆ → C₂H₄ + H₂ &nbsp;&nbsp;<span class="nowrap">Δ<i>H</i> ≈ +137&nbsp;kJ/mol</span></div>
+          </div>
+        </div>
+        <div class="col">
+          <p class="caption" style="margin:0 0 6px">Orientační výtěžky (% hmotnosti suroviny)</p>
+          <table class="data-table">
+            <thead><tr><th>produkt</th><th>z ethanu</th><th>z nafty</th></tr></thead>
+            <tbody>
+              <tr><td><b>ethylen</b></td><td>~80</td><td>~30</td></tr>
+              <tr><td>propylen</td><td>~2</td><td>~15</td></tr>
+              <tr><td>frakce C₄</td><td>~2</td><td>~9</td></tr>
+              <tr><td>pyrolýzní benzín</td><td>~2</td><td>~20</td></tr>
+              <tr><td>H₂, CH₄, ostatní</td><td>~14</td><td>~26</td></tr>
+            </tbody>
+          </table>
+          <p class="prose small mt mb0">Reakce je <b>silně endotermní</b>: teplo dodává spalování paliva v&nbsp;peci, a&nbsp;proto vzniká CO₂.</p>
+        </div>
+      </div>
+      <p class="src-line">Výtěžky: Zimmermann, Walzl (2009), Ullmann’s Encyclopedia; ethan s&nbsp;recyklem nezreagovaného podílu. Δ<i>H</i> z&nbsp;tabulkových slučovacích entalpií.</p>
+      <aside class="notes">Mechanismus je radikálový řetězec: iniciace homolytickým štěpením C–C (slabší než C–H), propagace odtržením vodíku a&nbsp;β-štěpením radikálu, terminace spojením radikálů. Studentům stačí: vysoká teplota „trhá“ vazby na radikály (molekulové fragmenty s&nbsp;nepárovým elektronem) a&nbsp;ty se přeskupí na menší molekuly s&nbsp;dvojnou vazbou. ΔH: ΔfH°(C₂H₆) = −84,0&nbsp;kJ/mol, ΔfH°(C₂H₄) = +52,4&nbsp;kJ/mol → ΔH = +136,4&nbsp;kJ/mol. Výtěžky jsou orientační a&nbsp;závisí na tvrdosti krakování (teplota, doba zdržení) a&nbsp;složení nafty. Klíčová pointa: ethan dává skoro jen ethylen, nafta řadu „koproduktů“ (propylen, butadien, aromáty). To využijeme v&nbsp;seminární úloze A. Emise: běžně uváděno řádově 1–2&nbsp;t&nbsp;CO₂ na tunu ethylenu podle suroviny a&nbsp;účinnosti (Amghizar et&nbsp;al. 2020, React. Chem. Eng. 5:239); před citováním konkrétního čísla ověřte. Elektrifikace: BASF, SABIC a&nbsp;Linde provozují od roku 2024 v&nbsp;Ludwigshafenu demonstrační elektricky vyhřívanou krakovací pec.</aside>
+    </section>
+
+    <!-- 13 calc ethane -->
+    <section>
+      <div class="tag-label calc">Výpočet · 4&nbsp;minuty ve dvojicích</div>
+      <h3 class="title">Kolik ethanu je potřeba na 1&nbsp;t polyethylenu?</h3>
+      <div class="row">
+        <div class="col">
+          <div class="task-panel">
+            <ol>
+              <li>Kolik t ethanu by stačilo na 1&nbsp;t ethylenu, kdyby reakce C₂H₆ → C₂H₄ + H₂ proběhla beze ztrát?</li>
+              <li>Skutečný výtěžek je ~80&nbsp;%. Kolik t ethanu je potřeba?</li>
+              <li>Kolik t nafty by bylo potřeba na stejnou 1&nbsp;t ethylenu (výtěžek ~30&nbsp;%)?</li>
+            </ol>
+          </div>
+        </div>
+        <div class="col">
+          <div class="example-panel">
+            <p class="prose tight"><b>Molární hmotnosti (g/mol):</b> C₂H₆ 30,07; C₂H₄ 28,05; H₂ 2,02.</p>
+            <p class="prose tight mb0"><b>Nápověda:</b> polymerací ethylenu na PE se hmotnost nemění (n&nbsp;C₂H₄ → (C₂H₄)ₙ), takže 1&nbsp;t ethylenu ≈ 1&nbsp;t PE.</p>
+          </div>
+        </div>
+      </div>
+      <aside class="notes">Úloha propojuje stechiometrii s&nbsp;rozhodováním o&nbsp;surovině. Řešení na dalším slidu.</aside>
+    </section>
+
+    <!-- 14 solution -->
+    <section>
+      <div class="kicker">Řešení · ethan a&nbsp;nafta na 1&nbsp;t PE</div>
+      <div class="row">
+        <div class="col">
+          <div class="answer-panel">
+            <p><b>1.</b> 1&nbsp;t × 30,07 ÷ 28,05 = <b>1,07&nbsp;t ethanu</b> (+ 0,07&nbsp;t H₂)</p>
+            <p><b>2.</b> 1&nbsp;t ÷ 0,80 = <b>1,25&nbsp;t ethanu</b></p>
+            <p style="margin:0"><b>3.</b> 1&nbsp;t ÷ 0,30 = <b>3,3&nbsp;t nafty</b></p>
+          </div>
+        </div>
+        <div class="col">
+          <div class="example-panel">
+            <p class="prose tight">Z&nbsp;nafty ale vznikne navíc ~0,5&nbsp;t propylenu, ~0,3&nbsp;t frakce C₄ a&nbsp;~0,7&nbsp;t aromátů.</p>
+            <p class="prose tight mb0"><b>Pro manažera:</b> „méně suroviny“ ještě neznamená lepší volbu. Rozhoduje, kdo odebere <b>koprodukty</b>.</p>
+          </div>
+        </div>
+      </div>
+      <aside class="notes">1) 1&nbsp;t C₂H₄ = 35,65&nbsp;kmol; × 30,07 = 1,072&nbsp;t C₂H₆; vodík 35,65 × 2,016 = 0,072&nbsp;t (kontrola: 1,072 = 1 + 0,072). 2) 1,0 / 0,8 = 1,25&nbsp;t (zbytek: methan, vodík, malé množství vyšších uhlovodíků). 3) 1 / 0,30 = 3,33&nbsp;t nafty; koprodukty: 3,33 × 0,15 = 0,50&nbsp;t propylenu; × 0,09 = 0,30&nbsp;t C₄; × 0,20 = 0,67&nbsp;t pyrolýzního benzínu. Spotřeba vodíku: vedlejší vodík je cenný (hydrogenace, rafinerie).</aside>
+    </section>
+
+    <!-- 15 reforming scheme -->
+    <section>
+      <div class="kicker">Katalytické reformování · zdroj aromátů a&nbsp;vodíku</div>
+      <div class="diagram-wrap tight">
+        <svg viewBox="0 0 1050 300" style="max-height:250px" role="img" aria-label="Schéma katalytického reformování: těžký benzín s recyklovaným vodíkem prochází třemi ohřívači a třemi reaktory za sebou, pak separátorem; odchází vodík, část se vrací, a reformát bohatý na aromáty">
+          <defs><marker id="a15" viewBox="0 0 10 10" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="var(--ink-soft)"/></marker></defs>
+          <g font-family="var(--font-body)">
+            <path d="M880,150 L880,30 L90,30 L90,140" stroke="var(--water)" stroke-width="4" fill="none" marker-end="url(#a15)"/>
+            <text x="480" y="22" text-anchor="middle" font-size="20" fill="var(--water)">recyklovaný vodík</text>
+            <rect x="10" y="145" width="160" height="90" rx="12" fill="var(--ink)"/>
+            <text x="90" y="182" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">těžký benzín</text>
+            <text x="90" y="212" text-anchor="middle" font-size="21" fill="#fff">+ H₂</text>
+            <g>
+              <rect x="205" y="160" width="70" height="60" rx="10" fill="var(--danger)"/><text x="240" y="197" text-anchor="middle" font-size="20" fill="#fff">ohřev</text>
+              <rect x="300" y="95" width="90" height="190" rx="40" fill="var(--surface-2)" stroke="var(--ink-muted)" stroke-width="3"/><text x="345" y="196" text-anchor="middle" font-size="22" font-weight="700" fill="var(--ink)">R1</text>
+              <rect x="415" y="160" width="70" height="60" rx="10" fill="var(--danger)"/><text x="450" y="197" text-anchor="middle" font-size="20" fill="#fff">ohřev</text>
+              <rect x="510" y="95" width="90" height="190" rx="40" fill="var(--surface-2)" stroke="var(--ink-muted)" stroke-width="3"/><text x="555" y="196" text-anchor="middle" font-size="22" font-weight="700" fill="var(--ink)">R2</text>
+              <rect x="625" y="160" width="70" height="60" rx="10" fill="var(--danger)"/><text x="660" y="197" text-anchor="middle" font-size="20" fill="#fff">ohřev</text>
+              <rect x="720" y="95" width="90" height="190" rx="40" fill="var(--surface-2)" stroke="var(--ink-muted)" stroke-width="3"/><text x="765" y="196" text-anchor="middle" font-size="22" font-weight="700" fill="var(--ink)">R3</text>
+            </g>
+            <g stroke="var(--ink-soft)" stroke-width="4">
+              <path d="M172,190 L201,190" marker-end="url(#a15)"/><path d="M277,190 L296,190" marker-end="url(#a15)"/><path d="M392,190 L411,190" marker-end="url(#a15)"/><path d="M487,190 L506,190" marker-end="url(#a15)"/><path d="M602,190 L621,190" marker-end="url(#a15)"/><path d="M697,190 L716,190" marker-end="url(#a15)"/><path d="M812,190 L836,190" marker-end="url(#a15)"/>
+            </g>
+            <rect x="840" y="150" width="80" height="80" rx="30" fill="var(--water-soft)" stroke="var(--water)" stroke-width="3"/>
+            <text x="880" y="196" text-anchor="middle" font-size="18" fill="var(--ink)">separátor</text>
+            <path d="M922,165 L948,120" stroke="var(--ink-soft)" stroke-width="4" marker-end="url(#a15)"/>
+            <path d="M922,215 L948,250" stroke="var(--ink-soft)" stroke-width="4" marker-end="url(#a15)"/>
+            <text x="1040" y="105" text-anchor="end" font-size="22" font-weight="700" fill="var(--water)">H₂</text>
+            <text x="1040" y="128" text-anchor="end" font-size="19" fill="var(--ink-soft)">přebytek</text>
+            <rect x="940" y="245" width="100" height="50" rx="10" fill="var(--accent)"/>
+            <text x="990" y="277" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">reformát</text>
+            <text x="555" y="80" text-anchor="middle" font-size="20" fill="var(--ink-soft)">katalyzátor Pt (Pt–Re) na Al₂O₃ · ~500&nbsp;°C · 0,5–3&nbsp;MPa</text>
+          </g>
+        </svg>
+      </div>
+      <div class="row" style="margin-top:10px">
+        <div class="col"><div class="compare-panel" style="height:100%; padding:16px 22px"><h4 style="font-size:26px;margin-bottom:4px;color:var(--danger)">Proč tři reaktory a&nbsp;ohřev mezi nimi?</h4><p style="font-size:23px">Hlavní reakce (dehydrogenace) <b>spotřebovávají teplo</b>. Směs v&nbsp;reaktoru chladne, a&nbsp;proto se před dalším reaktorem znovu ohřeje.</p></div></div>
+        <div class="col"><div class="compare-panel" style="height:100%; padding:16px 22px"><h4 style="font-size:26px;margin-bottom:4px;color:var(--accent)">Produkty</h4><p style="font-size:23px"><b>Reformát</b>: vysokooktanový benzín a&nbsp;zdroj aromátů BTX (benzen, toluen, xyleny). Vedlejší produkt <b>vodík</b> pro další procesy rafinerie.</p></div></div>
+      </div>
+      <p class="src-line">Překresleno a&nbsp;zjednodušeno podle schématu reformingu KROHNE; podmínky: Blažek, Rábl (2006).</p>
+      <aside class="notes">Katalytické reformování zpracovává těžký primární benzín (~80–180&nbsp;°C). Bifunkční katalyzátor: platina (případně Pt–Re nebo Pt–Sn) na chlorovaném oxidu hlinitém; kov katalyzuje dehydrogenaci, kyselý nosič izomeraci. Podmínky: ~480–530&nbsp;°C, 0,5–3,5&nbsp;MPa (moderní jednotky s&nbsp;kontinuální regenerací katalyzátoru při nižším tlaku). Vodík se recykluje, aby omezil tvorbu koksu na katalyzátoru. Surovina musí být předem zbavena síry (hydrogenační rafinace), protože síra otravuje platinu. Spojení s&nbsp;tématem kritických surovin: platinové kovy (přednáška 3).</aside>
+    </section>
+
+    <!-- 16 reforming chemistry -->
+    <section>
+      <div class="kicker">Katalytické reformování · hlavní reakce</div>
+      <div class="diagram-wrap tight">
+        <svg viewBox="0 0 1050 330" role="img" aria-label="Dvě reakce: methylcyklohexan přechází na toluen a tři molekuly vodíku; n-heptan cyklizací a dehydrogenací přechází na toluen a čtyři molekuly vodíku">
+          <g font-family="var(--font-body)" fill="none" stroke="var(--ink)" stroke-width="3.5">
+            <!-- reaction 1: methylcyclohexane -->
+            <polygon points="150,60 189,82.5 189,127.5 150,150 111,127.5 111,82.5"/>
+            <line x1="150" y1="60" x2="150" y2="35"/>
+            <polygon points="470,60 509,82.5 509,127.5 470,150 431,127.5 431,82.5"/>
+            <circle cx="470" cy="105" r="26"/>
+            <line x1="470" y1="60" x2="470" y2="35"/>
+            <!-- reaction 2: toluene -->
+            <polygon points="470,215 509,237.5 509,282.5 470,305 431,282.5 431,237.5"/>
+            <circle cx="470" cy="260" r="26"/>
+            <line x1="470" y1="215" x2="470" y2="190"/>
+          </g>
+          <g font-family="var(--font-body)" fill="var(--ink)">
+            <text x="150" y="28" text-anchor="middle" font-size="22">CH₃</text>
+            <text x="470" y="28" text-anchor="middle" font-size="22">CH₃</text>
+            <text x="470" y="183" text-anchor="middle" font-size="22">CH₃</text>
+            <text x="150" y="182" text-anchor="middle" font-size="21" fill="var(--ink-soft)">methylcyklohexan C₇H₁₄</text>
+            <text x="320" y="112" text-anchor="middle" font-size="34">→</text>
+            <text x="320" y="78" text-anchor="middle" font-size="19" fill="var(--ink-soft)">Pt, ~500&nbsp;°C</text>
+            <text x="560" y="115" font-size="30" font-weight="700">+ 3&nbsp;H₂</text>
+            <text x="150" y="268" text-anchor="middle" font-size="25">CH₃–(CH₂)₅–CH₃</text>
+            <text x="150" y="300" text-anchor="middle" font-size="21" fill="var(--ink-soft)">n-heptan C₇H₁₆</text>
+            <text x="320" y="268" text-anchor="middle" font-size="34">→</text>
+            <text x="560" y="270" font-size="30" font-weight="700">+ 4&nbsp;H₂</text>
+            <text x="760" y="70" font-size="24" font-weight="700" fill="var(--primary)">dehydrogenace</text>
+            <text x="760" y="102" font-size="21" fill="var(--ink-soft)">z&nbsp;cyklohexanů vznikají</text>
+            <text x="760" y="130" font-size="21" fill="var(--ink-soft)">aromáty a&nbsp;vodík</text>
+            <text x="760" y="235" font-size="24" font-weight="700" fill="var(--primary)">dehydrocyklizace</text>
+            <text x="760" y="267" font-size="21" fill="var(--ink-soft)">řetězec se uzavře do</text>
+            <text x="760" y="295" font-size="21" fill="var(--ink-soft)">kruhu a&nbsp;odštěpí vodík</text>
+            <text x="470" y="325" text-anchor="middle" font-size="21" fill="var(--ink-soft)">toluen C₇H₈</text>
+          </g>
+        </svg>
+      </div>
+      <p class="prose small mt mb0">Další reakce: izomerace (z&nbsp;n-alkanů rozvětvené izoalkany, vyšší oktanové číslo). Obě reakce výše jsou <b>endotermní</b> a&nbsp;uvolňují <b>vodík</b>.</p>
+      <p class="src-line">Reakce podle kap. Chemizmus katalytického reformování; Blažek, Rábl (2006). Kruh se šestiúhelníkem = cyklohexanový kruh, s&nbsp;kružnicí = benzenové jádro.</p>
+      <aside class="notes">Vyčíslení: C₇H₁₄ → C₇H₈ + 3&nbsp;H₂ (H: 14 = 8 + 6); C₇H₁₆ → C₇H₈ + 4&nbsp;H₂ (H: 16 = 8 + 8). Upozorněte na kreslení vzorců: v&nbsp;šestiúhelníku je každý vrchol atom uhlíku s&nbsp;potřebným počtem vodíků; kružnice uvnitř znamená aromatický (delokalizovaný) systém benzenu. Bonusová otázka: kolik kg vodíku vznikne na 1&nbsp;t toluenu z&nbsp;methylcyklohexanu? 3 × 2,016 / 92,14 = 0,066&nbsp;t, tedy ~66&nbsp;kg. Vodík z&nbsp;reformování je dnes v&nbsp;rafineriích důležitý pro odsiřování paliv.</aside>
+    </section>
+
+    <!-- 17 syngas -->
+    <section>
+      <div class="kicker">Syntézní plyn · uhlík z&nbsp;plynu, uhlí, biomasy i&nbsp;CO₂</div>
+      <div class="row">
+        <div class="col">
+          <div class="chem-slide-panel" style="padding:14px 22px">
+            <p class="prose small" style="font-size:24px;margin-bottom:4px"><b>1 · Výroba syntézního plynu</b> (CO + H₂)</p>
+            <div class="formula eq" style="margin-bottom:10px">CH₄ + H₂O → CO + 3&nbsp;H₂ &nbsp;<span class="lab">parní reformování</span><br>C + H₂O → CO + H₂ &nbsp;<span class="lab">zplyňování uhlí</span></div>
+            <p class="prose small" style="font-size:24px;margin-bottom:4px"><b>2 · Methanol</b> (Cu/ZnO, ~250&nbsp;°C, 5–10&nbsp;MPa)</p>
+            <div class="formula eq" style="margin-bottom:10px">CO + 2&nbsp;H₂ → CH₃OH</div>
+            <p class="prose small" style="font-size:24px;margin-bottom:4px"><b>3 · Methanol na olefiny</b> (MTO, Čína)</p>
+            <div class="formula eq">2&nbsp;CH₃OH → C₂H₄ + 2&nbsp;H₂O</div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="chem-slide-panel" style="padding:14px 22px; border-left-color:var(--accent)">
+            <p class="prose small" style="font-size:24px;margin-bottom:4px"><b>Fischerova–Tropschova syntéza</b> (Co nebo Fe, 200–350&nbsp;°C, 2–3&nbsp;MPa)</p>
+            <div class="formula eq" style="margin-bottom:10px">n&nbsp;CO + (2n+1)&nbsp;H₂ → CₙH₂ₙ₊₂ + n&nbsp;H₂O</div>
+            <p class="prose small mb0" style="font-size:24px">Z&nbsp;malých molekul se „staví“ uhlovodíkové řetězce. Silně <b>exotermní</b>. Za 2. světové války z&nbsp;uhlí (Německo), dnes Sasol (JAR), syntetická letecká paliva a&nbsp;e-paliva.</p>
+          </div>
+          <div class="example-panel" style="padding:14px 22px; margin-top:12px">
+            <p class="prose small mb0" style="font-size:24px">Syntézní plyn lze vyrobit i&nbsp;z&nbsp;<b>biomasy</b> nebo z&nbsp;<b>CO₂ a&nbsp;vodíku</b> (přednáška 4). Chemie zůstává, mění se zdroj uhlíku.</p>
+          </div>
+        </div>
+      </div>
+      <p class="src-line">Peer, Najser, Chlond (2013), <i>Syntéza kapalných paliv</i>, Energie z&nbsp;biomasy XIV; IEA (2018).</p>
+      <aside class="notes">FT: Peer et&nbsp;al. (2013) uvádějí přípravu syngasu, čištění, kompresi na 2–3&nbsp;MPa a&nbsp;syntézu na kobaltovém nebo železném katalyzátoru; loňská přednáška 150–300&nbsp;°C. V&nbsp;literatuře se rozlišuje nízkoteplotní FT (~200–240&nbsp;°C, Co nebo Fe, vosky a&nbsp;nafta) a&nbsp;vysokoteplotní FT (~300–350&nbsp;°C, Fe, lehčí produkty a&nbsp;olefiny). Methan je nežádoucí vedlejší produkt; kobalt ho tvoří méně. Historie: Německo za války vyrábělo syntetická paliva z&nbsp;uhlí převážně hydrogenací (Bergiusův proces), menší část Fischerovou–Tropschovou syntézou; Sasol v&nbsp;JAR provozuje FT na uhlí dodnes. Methanol: vyčíslení CO + 2&nbsp;H₂ → CH₃OH; MTO: 2&nbsp;CH₃OH → C₂H₄ + 2&nbsp;H₂O, analogicky 3&nbsp;CH₃OH → C₃H₆ + 3&nbsp;H₂O. IEA (2018): kapacita uhelného methanolu na olefiny v&nbsp;Číně se mezi lety 2017 a&nbsp;2025 téměř zdvojnásobí. Pozor na emise: uhlí jako surovina má nejvyšší emise na tunu produktu (hodně CO₂ při úpravě poměru CO:H₂).</aside>
+    </section>
+
+    <!-- 18 poster redrawn -->
+    <section>
+      <div class="kicker">Od suroviny k&nbsp;základním chemikáliím</div>
+      <div class="diagram-wrap tight">
+        <svg viewBox="0 0 1050 420" role="img" aria-label="Schéma: primární benzín z ropy jde na parní krakování a na katalytické reformování, ethan a propan ze zemního plynu na parní krakování a dehydrogenaci propanu, methan a uhlí přes syntézní plyn na methanol; vznikají olefiny, aromáty a methanol; dole nové zdroje uhlíku: bioethanol, bionafta, pyrolýzní olej z odpadních plastů, CO2 a vodík, biomethan">
+          <defs><marker id="a18" viewBox="0 0 10 10" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="var(--ink-soft)"/></marker></defs>
+          <g font-family="var(--font-body)">
+            <text x="155" y="22" text-anchor="middle" font-size="21" font-weight="700" fill="var(--ink-muted)">SUROVINA</text>
+            <text x="520" y="22" text-anchor="middle" font-size="21" font-weight="700" fill="var(--ink-muted)">PROCES</text>
+            <text x="885" y="22" text-anchor="middle" font-size="21" font-weight="700" fill="var(--ink-muted)">ZÁKLADNÍ CHEMIKÁLIE</text>
+            <!-- row 1 -->
+            <rect x="10" y="38" width="290" height="62" rx="12" fill="var(--ink)"/><text x="155" y="66" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">primární benzín</text><text x="155" y="90" text-anchor="middle" font-size="19" fill="#fff">z&nbsp;ropy</text>
+            <rect x="375" y="38" width="290" height="62" rx="12" fill="var(--danger)"/><text x="520" y="76" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">parní krakování</text>
+            <rect x="740" y="38" width="300" height="62" rx="12" fill="var(--accent)"/><text x="890" y="66" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">olefiny</text><text x="890" y="90" text-anchor="middle" font-size="19" fill="#fff">ethylen, propylen, butadien</text>
+            <!-- row 2 -->
+            <rect x="10" y="118" width="290" height="62" rx="12" fill="var(--ink-muted)"/><text x="155" y="146" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">ethan, propan</text><text x="155" y="170" text-anchor="middle" font-size="19" fill="#fff">ze zemního plynu</text>
+            <rect x="375" y="118" width="290" height="62" rx="12" fill="var(--danger)" opacity=".85"/><text x="520" y="146" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">krakování,</text><text x="520" y="170" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">dehydrogenace propanu</text>
+            <!-- row 3 -->
+            <rect x="10" y="198" width="290" height="62" rx="12" fill="var(--ink)"/><text x="155" y="226" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">těžký benzín</text><text x="155" y="250" text-anchor="middle" font-size="19" fill="#fff">z&nbsp;ropy</text>
+            <rect x="375" y="198" width="290" height="62" rx="12" fill="var(--water)"/><text x="520" y="236" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">katalytické reformování</text>
+            <rect x="740" y="198" width="300" height="62" rx="12" fill="var(--accent)"/><text x="890" y="226" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">aromáty BTX</text><text x="890" y="250" text-anchor="middle" font-size="19" fill="#fff">benzen, toluen, xyleny</text>
+            <!-- row 4 -->
+            <rect x="10" y="278" width="290" height="62" rx="12" fill="var(--ink-muted)"/><text x="155" y="306" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">methan, uhlí</text><text x="155" y="330" text-anchor="middle" font-size="19" fill="#fff">zemní plyn, uhlí</text>
+            <rect x="375" y="278" width="290" height="62" rx="12" fill="var(--primary)"/><text x="520" y="316" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">syntézní plyn CO + H₂</text>
+            <rect x="740" y="278" width="300" height="62" rx="12" fill="var(--accent)"/><text x="890" y="316" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">methanol (→ olefiny)</text>
+            <!-- arrows -->
+            <g stroke="var(--ink-soft)" stroke-width="3.5" fill="none">
+              <path d="M302,69 L371,69" marker-end="url(#a18)"/>
+              <path d="M302,149 L371,149" marker-end="url(#a18)"/>
+              <path d="M302,229 L371,229" marker-end="url(#a18)"/>
+              <path d="M302,309 L371,309" marker-end="url(#a18)"/>
+              <path d="M667,69 L736,69" marker-end="url(#a18)"/>
+              <path d="M667,149 L700,149 L700,85 L736,85" marker-end="url(#a18)"/>
+              <path d="M667,229 L736,229" marker-end="url(#a18)"/>
+              <path d="M667,309 L736,309" marker-end="url(#a18)"/>
+              <path d="M300,85 Q340,150 371,215" marker-end="url(#a18)" stroke-dasharray="7 6"/>
+            </g>
+            <!-- new feedstocks -->
+            <rect x="10" y="360" width="1030" height="56" rx="12" fill="var(--surface)" stroke="var(--primary)" stroke-width="3" stroke-dasharray="9 6"/>
+            <text x="28" y="396" font-size="21" font-weight="700" fill="var(--primary)">Nové zdroje uhlíku:</text>
+            <text x="230" y="396" font-size="21" fill="var(--ink)">bioethanol · bionafta · pyrolýzní olej z&nbsp;odpadních plastů · CO₂ + H₂ · biomethan</text>
+          </g>
+        </svg>
+      </div>
+      <p class="src-line">Překresleno a&nbsp;zjednodušeno podle: Petrochemicals Europe (2023), <i>Petrochemistry Flowchart</i>, verze 1, petrochemistry.eu; IEA (2018).</p>
+      <aside class="notes">Originální poster ukazuje přes sto produktů; zde jen kostra „surovina → proces → základní chemikálie“. Přerušovaná šipka: primární benzín je surovinou krakování i&nbsp;reformování (lehký benzín jde spíš na krakování, těžký na reformování). Dehydrogenace propanu: C₃H₈ → C₃H₆ + H₂ (cílená výroba propylenu, rychle roste). Spodní lišta odpovídá spodnímu okraji posteru: bioethanol (dehydratací na ethylen: C₂H₅OH → C₂H₄ + H₂O), bionafta (z&nbsp;rostlinných olejů a&nbsp;odpadních tuků), pyrolýzní olej z&nbsp;chemické recyklace plastů, CO₂ + vodík, biomethan. Tyto zdroje jen pojmenujte; chemická recyklace a&nbsp;bioplasty jsou náplní prezentací T5 a&nbsp;T6. Pointa: stejné procesy a&nbsp;stejné molekuly, jiný původ uhlíku.</aside>
+    </section>
+
+    <!-- 19 table monomers to products -->
+    <section>
+      <div class="kicker">Ze základních chemikálií ke každodenním výrobkům</div>
+      <table class="data-table">
+        <thead><tr><th>Základní chemikálie</th><th>Hlavní polymery</th><th>Typické výrobky</th></tr></thead>
+        <tbody>
+          <tr><td><b>ethylen</b></td><td>PE; PVC (přes vinylchlorid); PET (přes ethylenglykol)</td><td>fólie, sáčky, trubky, okna, lahve</td></tr>
+          <tr><td><b>propylen</b></td><td>PP</td><td>kelímky, víčka, nárazníky, netkané textilie</td></tr>
+          <tr><td><b>butadien</b></td><td>syntetický kaučuk (SBR), ABS</td><td>pneumatiky, kryty elektroniky</td></tr>
+          <tr><td><b>benzen</b></td><td>PS (přes styren), polykarbonát, nylon</td><td>izolace, obaly, brýle, textil</td></tr>
+          <tr><td><b>p-xylen</b></td><td>PET (přes kyselinu tereftalovou)</td><td>lahve, polyesterová vlákna</td></tr>
+          <tr><td><b>methanol</b></td><td>formaldehydové pryskyřice</td><td>lepidla do dřevotřísky</td></tr>
+        </tbody>
+      </table>
+      <p class="src-line">Podle: Petrochemicals Europe (2023), <i>Petrochemistry Flowchart</i>.</p>
+      <aside class="notes">PET vzniká ze dvou cest: kyselina tereftalová (z&nbsp;p-xylenu, aromáty) a&nbsp;ethylenglykol (z&nbsp;ethylenu přes ethylenoxid). Jeden plast tedy potřebuje produkty krakování i&nbsp;reformování. Polykarbonát: bisfenol A&nbsp;(z&nbsp;fenolu a&nbsp;acetonu, ty z&nbsp;kumenu, tedy z&nbsp;benzenu a&nbsp;propylenu). Nylon 6,6 přes cyklohexan z&nbsp;benzenu. Otázka do pléna: „Vyberte předmět, který máte u&nbsp;sebe, a&nbsp;dohledejte jeho cestu v&nbsp;tabulce.“</aside>
+    </section>
+
+    <!-- 20 verify claim -->
+    <section class="think-slide">
+      <div class="tag-label think">Ověř to · 2&nbsp;minuty</div>
+      <p class="question">„Petrochemikálie jsou obsaženy v&nbsp;95&nbsp;% všech vyrobených produktů.“</p>
+      <p class="facilitate">Kdo to tvrdí? Co znamená „obsaženy“ (stačí lepidlo, barva, obal)? Existuje primární zdroj s&nbsp;metodikou? Pravdivé tvrzení může být zároveň zavádějící.</p>
+      <aside class="notes">Titulek posteru Petrochemicals Europe (2023), tedy průmyslového sdružení, které má zájem ukázat nepostradatelnost odvětví. Tvrzení je v&nbsp;širokém smyslu pravděpodobné (barvy, lepidla, obaly, maziva), ale bez metodiky ho ověřit nelze: verdikt „nelze ověřit“ nebo „pravdivé, ale zavádějící“ (z&nbsp;„obsaženy“ neplyne, že tvoří podstatnou část výrobku). Stejný postup (kdo, co přesně, primární zdroj, verdikt) chceme v&nbsp;projektu; T5 a&nbsp;T6 ho dnes předvedou.</aside>
+    </section>
+
+    <!-- 21 divider polymers -->
+    <section class="divider-slide">
+      <div class="num">02</div>
+      <h2>Polymery</h2>
+      <p>Dlouhé řetězce z&nbsp;malých molekul</p>
+      <aside class="notes">Čas: cca 30&nbsp;minut včetně dvou výpočtů a&nbsp;práce s&nbsp;daty.</aside>
+    </section>
+
+    <!-- 22 monomer polymer -->
+    <section>
+      <div class="kicker">Monomer → polymer</div>
+      <div class="diagram-wrap tight">
+        <svg viewBox="0 0 1050 230" role="img" aria-label="Rovnice polymerace: n molekul ethylenu CH2=CH2 se spojí do řetězce polyethylenu, opakující se jednotka CH2-CH2 v hranaté závorce s indexem n">
+          <g font-family="var(--font-body)" fill="var(--ink)">
+            <text x="20" y="80" font-size="34">n</text>
+            <g font-size="32" font-weight="600">
+              <text x="60" y="80">H₂C=CH₂</text>
+            </g>
+            <text x="300" y="80" font-size="40">→</text>
+            <text x="390" y="80" font-size="34" font-weight="600">–[CH₂–CH₂]–</text>
+            <text x="590" y="95" font-size="24" font-weight="700">n</text>
+            <text x="650" y="80" font-size="25" fill="var(--ink-soft)">… –CH₂–CH₂–CH₂–CH₂–CH₂–CH₂– …</text>
+            <text x="60" y="125" font-size="21" fill="var(--ink-soft)">monomer ethylen</text>
+            <text x="390" y="125" font-size="21" fill="var(--ink-soft)">opakující se jednotka</text>
+            <text x="650" y="125" font-size="21" fill="var(--ink-soft)">řetězec polyethylenu (PE)</text>
+            <rect x="20" y="150" width="1010" height="66" rx="12" fill="var(--surface-2)"/>
+            <text x="40" y="192" font-size="23">Dvojná vazba C=C se „otevře“ a&nbsp;molekuly se spojí jednoduchými vazbami. <tspan font-weight="700">Nic se neodštěpí.</tspan></text>
+          </g>
+        </svg>
+      </div>
+      <div class="row mt">
+        <div class="col"><div class="compare-panel" style="height:100%"><h4 style="color:var(--primary)">Polymerační stupeň n</h4><p>Počet opakujících se jednotek v&nbsp;řetězci. U&nbsp;běžného PE desítky tisíc: n&nbsp;=&nbsp;10&nbsp;000 → <i>M</i>&nbsp;≈&nbsp;280&nbsp;000&nbsp;g/mol.</p></div></div>
+        <div class="col"><div class="compare-panel" style="height:100%"><h4 style="color:var(--accent)">Plast = polymer + aditiva</h4><p>Řetězce různé délky (polymer nemá jednu molární hmotnost) a&nbsp;přísady, které upravují vlastnosti.</p></div></div>
+      </div>
+      <aside class="notes">Pojmy: monomer (malá molekula s&nbsp;reaktivní skupinou), polymer (makromolekula z&nbsp;mnoha opakujících se jednotek), polymerační stupeň. Polymer je směs řetězců různé délky, proto se udává průměrná molární hmotnost. 10&nbsp;000 × 28,05 = 280&nbsp;500&nbsp;g/mol. Plast je technický materiál: polymer + aditiva (změkčovadla, stabilizátory, plniva, barviva). Pojem „plast“ vs. „polymer“ studenti často zaměňují.</aside>
+    </section>
+
+    <!-- 23 vinyl polymers -->
+    <section>
+      <div class="kicker">Čtyři nejčastější „vinylové“ polymery</div>
+      <table class="data-table">
+        <thead><tr><th>Monomer</th><th>Vzorec</th><th>Polymer · opakující se jednotka</th><th>X</th></tr></thead>
+        <tbody>
+          <tr><td>ethylen</td><td class="nowrap">CH₂=CH₂</td><td><b>PE</b> · –[CH₂–CH₂]ₙ–</td><td>H</td></tr>
+          <tr><td>propylen</td><td class="nowrap">CH₂=CH–CH₃</td><td><b>PP</b> · –[CH₂–CH(CH₃)]ₙ–</td><td>CH₃</td></tr>
+          <tr><td>vinylchlorid</td><td class="nowrap">CH₂=CH–Cl</td><td><b>PVC</b> · –[CH₂–CHCl]ₙ–</td><td>Cl</td></tr>
+          <tr><td>styren</td><td class="nowrap">CH₂=CH–C₆H₅</td><td><b>PS</b> · –[CH₂–CH(C₆H₅)]ₙ–</td><td>benzenové jádro</td></tr>
+        </tbody>
+      </table>
+      <div class="example-panel mt" style="padding:18px 28px">
+        <p class="prose tight mb0">Obecně CH₂=CH–X. <b>Skupina X</b> rozhoduje o&nbsp;vlastnostech: PP snese vyšší teplotu než PE, PVC je díky chloru nehořlavější a&nbsp;tvrdší, PS je křehký a&nbsp;průhledný.</p>
+      </div>
+      <aside class="notes">Studentům ukažte, že vzorec opakující se jednotky „čtu“ z&nbsp;monomeru: dvojná vazba zmizí, na koncích jednotky jsou volné vazby. Vlastnosti (orientačně): PE měkne kolem 100–130&nbsp;°C, PP taje ~160&nbsp;°C (proto kelímky do mikrovlnky); PVC obsahuje 57&nbsp;% chloru hmotnostně (35,45 / 62,5), proto se při spalování tvoří HCl a&nbsp;je potřeba čištění spalin (přednáška 4); PS má objemné benzenové jádro, je tuhý a&nbsp;křehký. Vinylchlorid je karcinogen (výroba v&nbsp;uzavřených systémech, limity v&nbsp;ovzduší pracovišť).</aside>
+    </section>
+
+    <!-- 24 chain polymerisation -->
+    <section>
+      <div class="kicker">Řetězová (adiční) polymerace</div>
+      <div class="row">
+        <div class="col" style="flex:1.05">
+          <div class="chem-slide-panel" style="padding:20px 28px">
+            <p class="prose small" style="margin-bottom:6px"><b>Radikálový mechanismus</b> (R• = iniciátor, např. z&nbsp;peroxidu)</p>
+            <div class="formula eq">
+              <span class="lab">iniciace</span><br>R• + CH₂=CH₂ → R–CH₂–CH₂•<br>
+              <span class="lab">propagace</span><br>R–CH₂–CH₂• + CH₂=CH₂ → R–(CH₂)₄•<br>
+              <span class="lab">terminace</span><br>dva radikály se spojí → konec řetězce
+            </div>
+            <p class="prose small mt mb0">Řetěz roste po jedné molekule monomeru, tisíce kroků za zlomek sekundy.</p>
+          </div>
+        </div>
+        <div class="col">
+          <table class="data-table" style="font-size:23px">
+            <thead><tr><th></th><th>LDPE</th><th>HDPE</th></tr></thead>
+            <tbody>
+              <tr><td>způsob</td><td>radikálový</td><td>katalyzátor Ziegler–Natta</td></tr>
+              <tr><td>tlak</td><td>100–300&nbsp;MPa</td><td>pod 5&nbsp;MPa</td></tr>
+              <tr><td>řetězce</td><td>rozvětvené</td><td>lineární</td></tr>
+              <tr><td>hustota</td><td class="nowrap">0,91–0,94&nbsp;g/cm³</td><td class="nowrap">0,94–0,97&nbsp;g/cm³</td></tr>
+              <tr><td>použití</td><td>fólie, sáčky</td><td>kanystry, trubky</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <p class="src-line">Nobelova cena za chemii 1963: K.&nbsp;Ziegler a&nbsp;G.&nbsp;Natta (katalyzátory pro polymeraci olefinů za nízkého tlaku), nobelprize.org.</p>
+      <aside class="notes">Řetězová polymerace: aktivní centrum (radikál, ion nebo kov katalyzátoru) postupně přidává monomery. LDPE (low-density PE) vzniká radikálově za vysokého tlaku (100–300&nbsp;MPa) a&nbsp;teploty 150–300&nbsp;°C; radikál „přeskakuje“ v&nbsp;řetězci, tvoří se větve, řetězce se nemohou těsně složit, hustota je nižší. HDPE a&nbsp;PP vznikají na katalyzátorech Ziegler–Natta (TiCl₄ + organohlinité sloučeniny) nebo metalocenových za nízkého tlaku a&nbsp;teploty ~50–100&nbsp;°C; řetězce jsou lineární, více krystalické, hustší a&nbsp;pevnější. Stejný monomer, jiný proces, jiný materiál. Manažerská pointa: „PE“ není jeden materiál; při recyklaci a&nbsp;specifikaci záleží na typu.</aside>
+    </section>
+
+    <!-- 25 step polymerisation PET -->
+    <section>
+      <div class="kicker">Stupňovitá polymerace · polykondenzace a&nbsp;polyadice</div>
+      <div class="diagram-wrap tight">
+        <svg viewBox="0 0 1050 250" role="img" aria-label="Polykondenzace PET: n molekul kyseliny tereftalové a n molekul ethylenglykolu dávají polyester PET a 2n molekul vody">
+          <g fill="none" stroke="var(--ink)" stroke-width="3">
+            <polygon points="235,60 212.5,99 167.5,99 145,60 167.5,21 212.5,21"/>
+            <circle cx="190" cy="60" r="24"/>
+            <polygon points="345,180 322.5,219 277.5,219 255,180 277.5,141 322.5,141"/>
+            <circle cx="300" cy="180" r="24"/>
+          </g>
+          <g font-family="var(--font-body)" fill="var(--ink)" font-size="25">
+            <text x="10" y="69" font-size="27">n</text>
+            <text x="144" y="69" text-anchor="end">HOOC–</text>
+            <text x="237" y="69">–COOH</text>
+            <text x="345" y="69" font-size="27">+&nbsp;&nbsp;n</text>
+            <text x="405" y="69">HO–CH₂–CH₂–OH</text>
+            <text x="190" y="128" text-anchor="middle" font-size="20" fill="var(--ink-soft)">kyselina tereftalová</text>
+            <text x="500" y="100" text-anchor="middle" font-size="20" fill="var(--ink-soft)">ethylenglykol</text>
+            <text x="20" y="191" font-size="34">→</text>
+            <text x="254" y="189" text-anchor="end">–[–OC–</text>
+            <text x="347" y="189">–CO–O–CH₂–CH₂–O–]ₙ–</text>
+            <text x="300" y="242" text-anchor="middle" font-size="20" fill="var(--ink-soft)">PET (polyester), esterová vazba –CO–O–</text>
+            <text x="680" y="191" font-size="28" font-weight="700" fill="var(--water)">+&nbsp;2n&nbsp;H₂O</text>
+            <text x="680" y="225" font-size="20" fill="var(--ink-soft)">voda se odštěpí</text>
+          </g>
+        </svg>
+      </div>
+      <div class="row mt">
+        <div class="col"><div class="compare-panel" style="height:100%"><h4 style="color:var(--water)">Polykondenzace</h4><p>Dvě skupiny reagují a&nbsp;odštěpí se malá molekula (H₂O). <b>PET</b> (ester), <b>polyamidy</b> (nylon, amid).</p></div></div>
+        <div class="col"><div class="compare-panel" style="height:100%"><h4 style="color:var(--primary)">Polyadice</h4><p>Skupiny reagují <b>bez odštěpení</b> čehokoli. <b>Polyuretany</b> (diisokyanát + diol), <b>epoxidy</b>.</p></div></div>
+      </div>
+      <aside class="notes">Stupňovitá polymerace: reagují spolu funkční skupiny libovolných molekul (monomerů i&nbsp;již vzniklých oligomerů), řetězec roste postupně spojováním kousků. Proto jsou potřeba velmi čisté výchozí látky a&nbsp;přesný poměr 1:1, jinak řetězce zůstanou krátké. Oprava loňského (a&nbsp;předchozí verze) zjednodušení: polyuretany <b>nejsou</b> kondenzační polymery, vznikají polyadicí (–N=C=O + HO– → –NH–CO–O–), nic se neodštěpí. Vzorec: přesně se uvolní 2n − 1 molekul vody (konce řetězce zůstanou jako –OH a&nbsp;–COOH), pro velké n zanedbatelný rozdíl. Esterová vazba v&nbsp;PET jde rozštěpit zpět (hydrolýza, glykolýza, methanolýza), uhlíková páteř PE ne; podrobně to rozvede T5.</aside>
+    </section>
+
+    <!-- 26 calc PET -->
+    <section>
+      <div class="tag-label calc">Výpočet · 4&nbsp;minuty ve dvojicích</div>
+      <h3 class="title">Hmotnostní bilance výroby 1&nbsp;t PET</h3>
+      <div class="row">
+        <div class="col">
+          <div class="task-panel">
+            <ol>
+              <li>Kolik kmol opakujících se jednotek obsahuje 1&nbsp;t PET?</li>
+              <li>Kolik t kyseliny tereftalové a&nbsp;ethylenglykolu je potřeba?</li>
+              <li>Kolik t vody vznikne? Ověřte, že vstupy = výstupy.</li>
+            </ol>
+          </div>
+        </div>
+        <div class="col">
+          <div class="example-panel">
+            <p class="prose tight"><b>Molární hmotnosti (g/mol):</b> jednotka PET C₁₀H₈O₄ 192,17; kyselina tereftalová C₈H₆O₄ 166,13; ethylenglykol C₂H₆O₂ 62,07; H₂O 18,02.</p>
+            <p class="prose tight mb0"><b>Nápověda:</b> na 1&nbsp;jednotku PET připadá 1&nbsp;molekula kyseliny, 1&nbsp;molekula glykolu a&nbsp;2&nbsp;molekuly vody.</p>
+          </div>
+        </div>
+      </div>
+      <aside class="notes">Úloha procvičuje hmotnostní bilanci, kterou manažer potřebuje u&nbsp;nákupu surovin a&nbsp;u&nbsp;tvrzení o&nbsp;podílu obnovitelného uhlíku (tvrzení typu „30&nbsp;% z&nbsp;rostlin“ u&nbsp;PET lahví nechte na T6).</aside>
+    </section>
+
+    <!-- 27 solution PET -->
+    <section>
+      <div class="kicker">Řešení · bilance PET</div>
+      <div class="row">
+        <div class="col">
+          <div class="answer-panel">
+            <p><b>1.</b> 1&nbsp;000&nbsp;kg ÷ 192,17 = <b>5,20&nbsp;kmol</b> jednotek</p>
+            <p><b>2.</b> kyselina: 5,20 × 166,13 = <b>0,864&nbsp;t</b><br>glykol: 5,20 × 62,07 = <b>0,323&nbsp;t</b></p>
+            <p style="margin:0"><b>3.</b> voda: 2 × 5,20 × 18,02 = <b>0,188&nbsp;t</b></p>
+          </div>
+        </div>
+        <div class="col">
+          <div class="example-panel">
+            <p class="prose tight"><b>Kontrola:</b> 0,864 + 0,323 = 1,187&nbsp;t vstupů = 1,000&nbsp;t PET + 0,188&nbsp;t vody (rozdíl jen zaokrouhlení).</p>
+            <p class="prose tight mb0">Na každou tunu PET se nakoupí <b>~1,19&nbsp;t</b> surovin. Hmotnostní bilance je základ každé uhlíkové stopy.</p>
+          </div>
+        </div>
+      </div>
+      <aside class="notes">Přesně: 1000 / 192,17 = 5,204&nbsp;kmol; TPA 864,5&nbsp;kg; EG 323,0&nbsp;kg; voda 187,5&nbsp;kg; 864,5 + 323,0 = 1&nbsp;187,5 = 1&nbsp;000 + 187,5. Kontrola vzorce jednotky: C₈H₆O₄ + C₂H₆O₂ − 2&nbsp;H₂O = C₁₀H₈O₄ ✓. Podíl uhlíku z&nbsp;ethylenglykolu: 2 z&nbsp;10 atomů C (20&nbsp;%); hmotnostně glykol tvoří 27&nbsp;% vstupů. Toto rozlišení (podíl atomů C vs. podíl hmotnosti) se hodí k&nbsp;diskusi po prezentaci T6.</aside>
+    </section>
+
+    <!-- 28 structure properties -->
+    <section>
+      <div class="kicker">Struktura řetězců určuje vlastnosti</div>
+      <div class="diagram-wrap tight">
+        <svg viewBox="0 0 1050 250" role="img" aria-label="Tři typy struktury: lineární řetězce uspořádané místy rovnoběžně, rozvětvené řetězce s postranními větvemi, síťované řetězce propojené příčnými vazbami">
+          <g fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+            <g stroke="var(--water)">
+              <polyline points="30,40 60,55 90,40 120,55 150,40 180,55 210,40 240,55 270,40 300,55"/>
+              <polyline points="30,75 60,90 90,75 120,90 150,75 180,90 210,75 240,90 270,75 300,90"/>
+              <polyline points="30,110 60,125 90,110 120,125 150,110 180,125 210,110 240,125"/>
+              <polyline points="60,145 90,160 120,145 150,160 180,145 210,160 240,145 270,160 300,145"/>
+            </g>
+            <g stroke="var(--accent)">
+              <polyline points="380,90 410,105 440,90 470,105 500,90 530,105 560,90 590,105 620,90 650,105"/>
+              <polyline points="440,90 425,60 440,35"/><polyline points="530,105 545,135 530,160"/><polyline points="590,105 600,75 620,55 640,45"/>
+              <polyline points="400,140 430,155 460,140 490,155 520,140 550,155 580,140 610,155"/>
+              <polyline points="490,155 480,185 495,205"/><polyline points="580,140 595,115"/>
+            </g>
+            <g stroke="var(--danger)">
+              <polyline points="730,40 760,55 790,40 820,55 850,40 880,55 910,40 940,55 970,40 1000,55"/>
+              <polyline points="730,150 760,165 790,150 820,165 850,150 880,165 910,150 940,165 970,150 1000,165"/>
+            </g>
+            <g stroke="var(--ink)" stroke-width="4">
+              <line x1="790" y1="40" x2="790" y2="150"/><line x1="880" y1="55" x2="880" y2="165"/><line x1="970" y1="40" x2="970" y2="150"/>
+            </g>
+          </g>
+          <g font-family="var(--font-body)" fill="var(--ink)">
+            <text x="165" y="205" text-anchor="middle" font-size="24" font-weight="700">lineární</text>
+            <text x="165" y="235" text-anchor="middle" font-size="20" fill="var(--ink-soft)">HDPE, PET</text>
+            <text x="515" y="232" text-anchor="middle" font-size="24" font-weight="700">rozvětvené</text>
+            <text x="880" y="205" text-anchor="middle" font-size="24" font-weight="700">síťované</text>
+            <text x="880" y="235" text-anchor="middle" font-size="20" fill="var(--ink-soft)">epoxidy, pryž, PUR pěna</text>
+            <text x="650" y="232" font-size="20" fill="var(--ink-soft)">LDPE</text>
+          </g>
+        </svg>
+      </div>
+      <div class="row mt">
+        <div class="col"><div class="compare-panel" style="height:100%"><h4 style="color:var(--water)">Termoplasty</h4><p>Řetězce drží slabé mezimolekulové síly. Teplem měknou a&nbsp;dají se <b>znovu roztavit</b>: PE, PP, PET, PVC, PS.</p></div></div>
+        <div class="col"><div class="compare-panel" style="height:100%"><h4 style="color:var(--danger)">Reaktoplasty a&nbsp;elastomery</h4><p>Řetězce spojují <b>kovalentní příčné vazby</b>. Teplem se neroztaví, ale rozloží. Pryž je řídce síťovaná (vulkanizace sírou), proto pruží.</p></div></div>
+      </div>
+      <aside class="notes">Lineární řetězce se mohou skládat těsně vedle sebe (krystalické oblasti), materiál je pevnější, hustší a&nbsp;méně průhledný. Větve brání uspořádání: LDPE je měkčí a&nbsp;průhlednější. Síťování (kovalentní vazby mezi řetězci) vytvoří jednu obří molekulu: reaktoplast (hustá síť, tvrdý, např. epoxid, fenolformaldehydová pryskyřice) nebo elastomer (řídká síť, pružný, např. vulkanizovaný kaučuk v&nbsp;pneumatikách). Pro konec životnosti z&nbsp;toho plyne: termoplast lze přetavit, reaktoplast a&nbsp;pryž ne (jen rozemlít nebo chemicky či tepelně rozložit). Podrobnosti recyklace nechte T5.</aside>
+    </section>
+
+    <!-- 29 additives -->
+    <section>
+      <div class="kicker">Aditiva · co je v&nbsp;plastu kromě polymeru</div>
+      <div class="row">
+        <div class="col" style="flex:1.6">
+          <table class="data-table" style="font-size:23px">
+            <thead><tr><th>Aditivum</th><th>K&nbsp;čemu</th><th>Typický obsah</th></tr></thead>
+            <tbody>
+              <tr><td><b>změkčovadla</b></td><td>ohebnost PVC (kabely, podlahy)</td><td class="nowrap">10–70&nbsp;%</td></tr>
+              <tr><td><b>retardéry hoření</b></td><td>elektronika, izolace</td><td class="nowrap">3–25&nbsp;%</td></tr>
+              <tr><td><b>stabilizátory</b></td><td>ochrana proti teplu a&nbsp;UV</td><td class="nowrap">0,05–3&nbsp;%</td></tr>
+              <tr><td><b>plniva</b></td><td>levnější, tužší materiál (CaCO₃, mastek)</td><td class="nowrap">až 50&nbsp;%</td></tr>
+              <tr><td><b>pigmenty</b></td><td>barva (TiO₂, saze)</td><td class="nowrap">0,001–10&nbsp;%</td></tr>
+            </tbody>
+          </table>
+          <p class="src-line">Hahladakis et&nbsp;al. (2018), <i>J. Hazard. Mater.</i> 344:&nbsp;179–199, tab.&nbsp;1 (hmotnostní %).</p>
+        </div>
+        <div class="col">
+          <div class="stat" style="margin-bottom:14px"><b>&gt;&nbsp;10&nbsp;000</b><span>látek použitelných při výrobě plastů, z&nbsp;toho ~2&nbsp;400 potenciálně problematických</span></div>
+          <p class="prose small mb0">Aditiva většinou <b>nejsou</b> s&nbsp;řetězcem chemicky vázána, a&nbsp;proto se mohou uvolňovat (migrace). Jejich výběr řídí regulace REACH.</p>
+          <p class="src-line">Wiesinger, Wang, Hellweg (2021), <i>Environ. Sci. Technol.</i> 55:&nbsp;9339–9351.</p>
+        </div>
+      </div>
+      <aside class="notes">Rozsahy podle přehledu Hahladakis et&nbsp;al. (2018, tab.&nbsp;1); jde o&nbsp;typické hodnoty v&nbsp;materiálu, ne o&nbsp;každý výrobek. Wiesinger et&nbsp;al. (2021) identifikovali 10&nbsp;547 látek spojených s&nbsp;plasty (monomery, aditiva, pomocné látky), z&nbsp;nich 2&nbsp;486 označili za potenciálně problematické (perzistence, bioakumulace, toxicita); u&nbsp;mnoha chybí data. Manažerská pointa: složení plastu často nezná ani odběratel; bez informací v&nbsp;dodavatelském řetězci nelze řídit riziko ani recyklovat do kvalitních výrobků. Navazuje přednáška 6 (strategie EU pro chemické látky, SSbD).</aside>
+    </section>
+
+    <!-- 30 codes -->
+    <section>
+      <div class="kicker">Identifikační kódy plastů</div>
+      <div class="row">
+        <div class="col" style="flex:1.2">
+          <table class="data-table">
+            <thead><tr><th>Kód</th><th>Polymer</th><th>Příklad výrobku</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>PET</td><td>lahve na nápoje</td></tr>
+              <tr><td>2</td><td>HDPE</td><td>kanystry, lahve od drogerie</td></tr>
+              <tr><td>3</td><td>PVC</td><td>okna, trubky</td></tr>
+              <tr><td>4</td><td>LDPE</td><td>fólie, sáčky</td></tr>
+              <tr><td>5</td><td>PP</td><td>kelímky, víčka</td></tr>
+              <tr><td>6</td><td>PS</td><td>kelímky, tácky, izolace</td></tr>
+              <tr><td>7</td><td>ostatní</td><td>směsi, vrstvené obaly, PC</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="col">
+          <div class="example-panel">
+            <p class="prose tight">Kód říká, <b>z&nbsp;čeho</b> výrobek je, ne že se recykluje.</p>
+            <p class="prose tight mb0"><b>Vyzkoušejte:</b> najděte kód na obalu, který máte u&nbsp;sebe (lahev, kelímek, sáček). Která skupina X z&nbsp;tabulky polymerů v&nbsp;něm je?</p>
+          </div>
+          <p class="prose small mt mb0">Kolik se z&nbsp;toho opravdu recykluje, ukáže prezentace <b>T5</b>.</p>
+        </div>
+      </div>
+      <p class="src-line">Číselné kódy podle ASTM D7611 (<i>Resin Identification Code</i>); v&nbsp;EU obaly též podle rozhodnutí Komise 97/129/ES.</p>
+      <aside class="notes">Krátká aktivita ze semináře 5 (třídění obalů), zkrácená na 2–3&nbsp;minuty. Typická zjištění: lahev PET (1), víčko PP nebo HDPE, kelímek od jogurtu PP (5) nebo PS (6), sáček od chipsů vrstvený (7 nebo bez kódu). Rozhodnutí 97/129/ES zavádí identifikační systém obalových materiálů (plasty 1–19, např. 1 PET, 2 HDPE, 3 PVC, 4 LDPE, 5 PP, 6 PS). Recyklační míry a&nbsp;osud odpadu nerozebírejte, patří do T5.</aside>
+    </section>
+
+    <!-- 31 OWID polymer -->
+    <section>
+      <div class="tag-label data">Data · světová výroba plastů podle druhu polymeru</div>
+      <div class="row">
+        <div class="col" style="flex:2.2">
+          <img class="fig" style="max-height:500px" src="obrázky/plastic-production-polymer.png" alt="Plošný graf Our World in Data: výroba primárních plastů podle polymeru 1990–2019; největší jsou PP, PE (HDPE, LDPE a LLDPE), vlákna, PVC a PET; barva naznačuje recyklovatelnost">
+        </div>
+        <div class="col">
+          <div class="task-panel" style="padding:20px 26px">
+            <ol style="margin:0">
+              <li style="font-size:23px">Kolik % výroby tvoří polyolefiny PE + PP? (HDPE 56, LDPE 54, PP 73&nbsp;Mt, celkem 460&nbsp;Mt)</li>
+              <li style="font-size:23px">Co znamenají barvy v&nbsp;grafu? Najděte to v&nbsp;podtitulku.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+      <p class="src-line">OECD (2022) <i>Global Plastics Outlook</i> via Our World in Data, CC BY. <a href="https://ourworldindata.org/grapher/plastic-production-polymer" target="_blank">otevřít ↗</a></p>
+      <aside class="notes">Řešení: (56 + 54 + 73) / 460 = 183 / 460 ≈ 40&nbsp;%. Pokud přidáte vlákna (~60&nbsp;Mt, hlavně polyester PET), PVC (51), PET (25), PS (21) a&nbsp;PUR (18), dostanete většinu výroby. Barvy: zelená = široce recyklovaný, modrá = středně, oranžová = omezeně, červená = obvykle nerecyklovaný, fialová = neznámo. Pointa: OWID přidal do grafu hodnocení; jde o&nbsp;interpretaci editorů, ne o&nbsp;naměřená data. Odkaz na T5, které vysvětlí, proč se PE a&nbsp;PP recyklují jinak než PET. Bioplasty (2,3&nbsp;Mt, ~0,5&nbsp;%) nechte T6. Hodnoty 2019 podle dat OWID (stav 10/2026).</aside>
+    </section>
+
+    <!-- 32 OWID sector -->
+    <section>
+      <div class="tag-label data">Data · kam plasty jdou (podle odvětví)</div>
+      <div class="row">
+        <div class="col" style="flex:2.2">
+          <img class="fig" style="max-height:500px" src="obrázky/plastic-production-by-sector.png" alt="Plošný graf Our World in Data: výroba primárních plastů podle odvětví 1990–2019; největší podíl mají obaly, pak stavebnictví, ostatní, doprava, spotřební zboží, textil a elektronika">
+        </div>
+        <div class="col">
+          <div class="example-panel" style="padding:20px 26px">
+            <p class="prose small" style="font-size:23px"><b>Obaly</b> ~140&nbsp;Mt (~30&nbsp;%), <b>stavebnictví</b> ~75&nbsp;Mt (~17&nbsp;%) v&nbsp;roce 2019.</p>
+            <p class="prose small mb0" style="font-size:23px"><b>Otázka:</b> Obal slouží dny, okno desítky let. Co to znamená pro množství odpadu za rok a&nbsp;pro firmu, která o&nbsp;obalu rozhoduje?</p>
+          </div>
+        </div>
+      </div>
+      <p class="src-line">OECD (2022) <i>Global Plastics Outlook</i> via Our World in Data, CC BY. Hodnoty odečteny z&nbsp;grafu. <a href="https://ourworldindata.org/grapher/plastic-production-by-sector" target="_blank">otevřít ↗</a></p>
+      <aside class="notes">Hodnoty odečtené z&nbsp;grafu za rok 2019 (ověřte v&nbsp;tabulce OWID, záložka Table): obaly ~143&nbsp;Mt, stavebnictví ~77&nbsp;Mt, ostatní ~66&nbsp;Mt, doprava ~62&nbsp;Mt, spotřební a&nbsp;institucionální výrobky ~46&nbsp;Mt, textil ~44&nbsp;Mt, elektronika ~17&nbsp;Mt. Odpověď: krátká životnost znamená, že obaly tvoří největší část odpadu v&nbsp;daném roce (Geyer et&nbsp;al. 2017: průměrná životnost obalů pod 1&nbsp;rok, stavebních plastů ~35&nbsp;let). Rozhodnutí o&nbsp;obalu (materiál, hmotnost, složení) dělá výrobce zboží, ne spotřebitel. Navazuje T5 (co se s&nbsp;odpadem děje) a&nbsp;seminární úloha B.</aside>
+    </section>
+
+    <!-- 33 calc combustion -->
+    <section>
+      <div class="tag-label calc">Výpočet · 3&nbsp;minuty ve dvojicích</div>
+      <h3 class="title">Kolik CO₂ vznikne spálením 1&nbsp;kg plastu?</h3>
+      <div class="row">
+        <div class="col">
+          <div class="task-panel">
+            <ol>
+              <li><b>PE:</b> jednotka –CH₂– (14,03&nbsp;g/mol) shoří na 1&nbsp;CO₂ (44,01&nbsp;g/mol). Kolik kg CO₂ z&nbsp;1&nbsp;kg PE?</li>
+              <li><b>PET:</b> jednotka C₁₀H₈O₄ (192,17&nbsp;g/mol) obsahuje 10&nbsp;atomů C. Kolik kg CO₂ z&nbsp;1&nbsp;kg PET?</li>
+              <li>Proč je u&nbsp;PET výsledek menší?</li>
+            </ol>
+          </div>
+        </div>
+        <div class="col">
+          <div class="example-panel">
+            <div class="formula sm" style="margin:0 0 12px; padding:10px 14px">–CH₂– + 1,5&nbsp;O₂ → CO₂ + H₂O</div>
+            <p class="prose tight mb0">Tohle je uhlík, který podle IEA „zůstal v&nbsp;produktu“ (slide 9). Do ovzduší se dostane až teď.</p>
+          </div>
+        </div>
+      </div>
+      <aside class="notes">Řešení na dalším slidu. Rovnice pro celý řetězec: (CH₂)ₙ + 1,5n&nbsp;O₂ → n&nbsp;CO₂ + n&nbsp;H₂O.</aside>
+    </section>
+
+    <!-- 34 solution combustion -->
+    <section>
+      <div class="kicker">Řešení · CO₂ ze spálení plastu</div>
+      <div class="row">
+        <div class="col">
+          <div class="answer-panel">
+            <p><b>1.</b> PE: 44,01 ÷ 14,03 = <b>3,14&nbsp;kg CO₂/kg</b> (stejně PP)</p>
+            <p><b>2.</b> PET: 10 × 44,01 ÷ 192,17 = <b>2,29&nbsp;kg CO₂/kg</b></p>
+            <p style="margin:0"><b>3.</b> PET obsahuje <b>33&nbsp;% kyslíku</b>, uhlíku je jen 63&nbsp;% (v&nbsp;PE 86&nbsp;%).</p>
+          </div>
+        </div>
+        <div class="col">
+          <div class="example-panel">
+            <p class="prose tight">Pro srovnání: 1&nbsp;kg benzínu ≈ 3,1&nbsp;kg CO₂. Spálit polyolefin je z&nbsp;hlediska CO₂ jako spálit palivo.</p>
+            <p class="prose tight mb0">Energie se při spalování dá využít (teplo, elektřina), ale <b>uhlík odchází jako CO₂</b>.</p>
+          </div>
+        </div>
+      </div>
+      <aside class="notes">PE: 44,01/14,03 = 3,137. PP: jednotka C₃H₆ 42,08&nbsp;g/mol, 3&nbsp;C → 132,03/42,08 = 3,137 (stejné, protože poměr C:H je stejný). PET: 440,1/192,17 = 2,290. Obsah C v&nbsp;PET: 120,1/192,17 = 62,5&nbsp;%; O: 64,0/192,17 = 33,3&nbsp;%. Benzín (~86&nbsp;% C) ~3,1&nbsp;kg CO₂/kg, tj. ~2,3&nbsp;kg/l. Navazuje seminární úloha B. Upozornění: v&nbsp;emisních inventurách se CO₂ ze spalování fosilního plastu v&nbsp;ZEVO počítá jako fosilní emise.</aside>
+    </section>
+
+    <!-- 35 divider seminar -->
+    <section class="divider-slide">
+      <div class="num">03</div>
+      <h2>Seminární práce</h2>
+      <p>Chemie v&nbsp;rozhodování manažera udržitelnosti</p>
+      <aside class="notes">Čas: ~30&nbsp;minut. Rozdělte studenty do tří skupin (2–3 osoby), každá jeden případ (A, B, C). 15&nbsp;minut práce, pak každá skupina 3–4&nbsp;minuty prezentuje a&nbsp;vy promítnete řešení. Při nedostatku času udělejte A&nbsp;a&nbsp;B společně a&nbsp;C zadejte jako domácí úkol.</aside>
+    </section>
+
+    <!-- 36 task A -->
+    <section>
+      <div class="task-slide-head">
+        <div class="task-swatch" style="background:var(--accent)"></div>
+        <div><h3 style="font-size:36px;">A · Ethan, nebo nafta?</h3></div>
+      </div>
+      <p class="scenario-text" style="font-size:25px; margin-bottom:10px">Evropská chemická firma krakuje <b>1&nbsp;Mt nafty</b> ročně. Vedení zvažuje přechod na levnější ethan dovážený lodí z&nbsp;USA. Firma dodává propylen výrobci PP, butadien výrobci pneumatik a&nbsp;benzen (z&nbsp;pyrolýzního benzínu) výrobci polystyrenu.</p>
+      <div class="row">
+        <div class="col" style="flex:1.45">
+          <ol class="task-steps" style="font-size:24px">
+            <li>Podle tabulky: kolik kt ethylenu, propylenu, C₄ a&nbsp;pyrolýzního benzínu vznikne dnes? Kolik kt ethanu by dalo stejné množství ethylenu?</li>
+            <li>Co se po přechodu stane s&nbsp;dodávkami odběratelům?</li>
+            <li>Jaká rizika přináší dovoz ethanu (dodavatelský řetězec, energie, emise)?</li>
+            <li>Doporučte vedení řešení ve třech větách.</li>
+          </ol>
+        </div>
+        <div class="col">
+          <p class="caption" style="margin:0 0 4px; font-size:22px"><b>Výtěžky parního krakování</b> (% hmotnosti suroviny)</p>
+          <table class="data-table" style="font-size:23px">
+            <thead><tr><th></th><th>nafta</th><th>ethan</th></tr></thead>
+            <tbody>
+              <tr><td>ethylen</td><td>30</td><td>80</td></tr>
+              <tr><td>propylen</td><td>15</td><td>2</td></tr>
+              <tr><td>frakce C₄</td><td>9</td><td>2</td></tr>
+              <tr><td>pyrolýzní benzín</td><td>20</td><td>2</td></tr>
+            </tbody>
+          </table>
+          <p class="src-line" style="font-size:19px; margin-top:6px">Orientační hodnoty podle Zimmermann, Walzl (2009), Ullmann’s Encyclopedia.</p>
+        </div>
+      </div>
+      <div class="data-hint2">Podklad: IEA (2018), mapa surovin podle regionů.</div>
+      <aside class="notes">Případ spojuje chemii krakování (koprodukty) s&nbsp;řízením dodavatelského řetězce. Řešení na dalším slidu.</aside>
+    </section>
+
+    <!-- 37 solution A -->
+    <section>
+      <div class="kicker">Řešení A · ethan, nebo nafta?</div>
+      <div class="row">
+        <div class="col">
+          <table class="data-table">
+            <thead><tr><th>kt/rok</th><th>1&nbsp;Mt nafty</th><th>375&nbsp;kt ethanu</th></tr></thead>
+            <tbody>
+              <tr><td><b>ethylen</b></td><td>300</td><td>300</td></tr>
+              <tr><td>propylen</td><td>150</td><td>~8</td></tr>
+              <tr><td>frakce C₄</td><td>90</td><td>~8</td></tr>
+              <tr><td>pyrolýzní benzín</td><td>200</td><td>~8</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="col">
+          <div class="answer-panel">
+            <p>Odběratelé propylenu, butadienu a&nbsp;benzenu <b>přijdou o&nbsp;suroviny</b>; firma o&nbsp;jejich tržby.</p>
+            <p>Rizika: jediný zdroj a&nbsp;námořní doprava, cena plynu v&nbsp;USA, emise z&nbsp;těžby a&nbsp;přepravy.</p>
+            <p style="margin:0"><b>Doporučení:</b> částečný přechod (pec na obě suroviny), smlouvy s&nbsp;odběrateli, výpočet uhlíkové stopy celého řetězce.</p>
+          </div>
+        </div>
+      </div>
+      <aside class="notes">Výpočet: nafta 1&nbsp;000&nbsp;kt × 0,30 = 300&nbsp;kt ethylenu; × 0,15 = 150&nbsp;kt propylenu; × 0,09 = 90&nbsp;kt C₄ (z&nbsp;toho butadien zhruba polovina); × 0,20 = 200&nbsp;kt pyrolýzního benzínu (zdroj benzenu). Ethan: 300 / 0,80 = 375&nbsp;kt; koprodukty ~2&nbsp;% každý ≈ 7,5&nbsp;kt. Skutečný příklad: INEOS od roku 2016 dováží ethan z&nbsp;USA speciálními loděmi do Norska (Rafnes) a&nbsp;Skotska (Grangemouth); řada evropských pecí umí zpracovat více surovin (flexibilní vsázka). Emise: ethanové krakování má nižší emise na tunu ethylenu, ale k&nbsp;hodnocení patří i&nbsp;úniky methanu při těžbě plynu a&nbsp;přeprava (hranice systému!). Pro odběratele propylenu existuje alternativa: dehydrogenace propanu (PDH) nebo nákup. Hodnoťte argumentaci, ne přesná čísla.</aside>
+    </section>
+
+    <!-- 38 task B -->
+    <section>
+      <div class="task-slide-head">
+        <div class="task-swatch" style="background:var(--water)"></div>
+        <div><h3 style="font-size:36px;">B · Uhlíková stopa jogurtového kelímku</h3></div>
+      </div>
+      <p class="scenario-text" style="font-size:25px; margin-bottom:10px">Mlékárna prodá ročně <b>50&nbsp;milionů kelímků</b> z&nbsp;PP, každý váží <b>5&nbsp;g</b>. Předpokládejte, že všechny kelímky skončí ve spalovně.</p>
+      <div class="row">
+        <div class="col" style="flex:1.25">
+          <ol class="task-steps" style="font-size:24px">
+            <li>Kolik t PP mlékárna ročně spotřebuje? Kolik t CO₂e připadá na jeho výrobu?</li>
+            <li>Kolik t CO₂ vznikne spálením kelímků? Jaký je to podíl celkových emisí?</li>
+            <li>Kam tyto emise patří podle GHG Protocol (scope 1, 2, 3)?</li>
+            <li>O&nbsp;kolik t CO₂e klesnou emise, když kelímek odlehčíte na 4&nbsp;g?</li>
+          </ol>
+        </div>
+        <div class="col">
+          <div class="example-panel" style="padding:16px 22px">
+            <p class="prose small" style="font-size:22px; line-height:1.4; margin:0 0 6px"><b>Údaje:</b></p>
+            <p class="prose small" style="font-size:22px; line-height:1.4; margin:0 0 6px">Výroba PP (od těžby ropy po granulát): <b>1,6&nbsp;kg CO₂e/kg</b></p>
+            <p class="prose small" style="font-size:22px; line-height:1.4; margin:0 0 6px">Spalování: (C₃H₆)ₙ + 4,5n&nbsp;O₂ → 3n&nbsp;CO₂ + 3n&nbsp;H₂O; <i>M</i>(C₃H₆) = 42,08, <i>M</i>(CO₂) = 44,01&nbsp;g/mol</p>
+            <p class="prose small" style="font-size:22px; line-height:1.4; margin:0"><b>Scope 1:</b> vlastní spalování a procesy firmy. <b>Scope 2:</b> nakoupená energie. <b>Scope 3:</b> ostatní emise v&nbsp;dodavatelském řetězci a&nbsp;po prodeji výrobků.</p>
+          </div>
+        </div>
+      </div>
+      <div class="data-hint2">Podklad - Emisní faktor výroby: PlasticsEurope, Eco-profile PP (průmyslové sdružení).</div>
+      <aside class="notes">Případ ukazuje, proč „uhlík v&nbsp;produktu“ patří do odpovědnosti firmy. Řešení na dalším slidu.</aside>
+    </section>
+
+    <!-- 39 solution B -->
+    <section>
+      <div class="kicker">Řešení B · kelímek od výroby po spálení</div>
+      <div class="row">
+        <div class="col">
+          <div class="answer-panel">
+            <p><b>1.</b> 50&nbsp;mil. × 5&nbsp;g = <b>250&nbsp;t PP</b>; výroba 250 × 1,6 = <b>400&nbsp;t CO₂e</b></p>
+            <p><b>2.</b> spálení 250 × 3,14 = <b>785&nbsp;t CO₂</b>; celkem ~1&nbsp;185&nbsp;t, z&nbsp;toho <b>~66&nbsp;%</b> na konci života</p>
+            <p><b>3.</b> obojí <b>scope 3</b>: nakoupené zboží (kat.&nbsp;1) a&nbsp;konec života prodaných výrobků (kat.&nbsp;12)</p>
+            <p style="margin:0"><b>4.</b> 4&nbsp;g: 200&nbsp;t PP → ~948&nbsp;t, úspora <b>~237&nbsp;t CO₂e</b> (20&nbsp;%)</p>
+          </div>
+        </div>
+        <div class="col">
+          <div class="example-panel">
+            <p class="prose tight">Většina emisí plastového obalu nevzniká v&nbsp;mlékárně, ale <b>u&nbsp;dodavatele</b> a&nbsp;<b>po spotřebě</b>.</p>
+            <p class="prose tight mb0">Nejsilnější páka je <b>méně materiálu</b>; další jsou opakované použití a&nbsp;jiný zdroj uhlíku (T5, T6).</p>
+          </div>
+        </div>
+      </div>
+      <aside class="notes">Výpočty: 5×10⁷ × 5&nbsp;g = 2,5×10⁸&nbsp;g = 250&nbsp;t. 250 × 1,6 = 400&nbsp;t CO₂e. 250 × 3,137 = 784&nbsp;t CO₂. Součet 1&nbsp;184&nbsp;t; 784 / 1&nbsp;184 = 66&nbsp;%. Pro 4&nbsp;g: 200 × (1,6 + 3,137) = 947&nbsp;t; úspora 237&nbsp;t. Emisní faktor: PlasticsEurope Eco-profile PP uvádí GWP řádově 1,6&nbsp;kg CO₂e/kg (cradle-to-gate, evropský průměr); jde o&nbsp;údaj průmyslového sdružení, před citováním ověřte aktuální verzi. Zjednodušení: neuvažujeme výrobu kelímku z&nbsp;granulátu, dopravu, víčko ani úsporu ze získané energie ve spalovně. Scope 3 podle GHG Protocol Corporate Value Chain (Scope 3) Standard (WRI/WBCSD 2011): kategorie 1 Purchased goods and services, kategorie 12 End-of-life treatment of sold products. Recyklaci a&nbsp;bio-PP záměrně neřešte, otevřou je T5 a&nbsp;T6.</aside>
+    </section>
+
+    <!-- 40 task C -->
+    <section>
+      <div class="task-slide-head">
+        <div class="task-swatch" style="background:var(--danger)"></div>
+        <div><h3 style="font-size:36px;">C · Změkčovadlo ve vinylové podlaze</h3></div>
+      </div>
+      <p class="scenario-text" style="font-size:25px; margin-bottom:10px">Vaše firma dováží vinylové podlahy (měkčené PVC) od mimoevropského dodavatele. Laboratorní test našel v&nbsp;nášlapné vrstvě <b>12&nbsp;% ftalátu DEHP</b> (hmotnostně).</p>
+      <div class="row">
+        <div class="col" style="flex:1.25">
+          <ol class="task-steps" style="font-size:24px">
+            <li>Proč se do PVC přidává změkčovadlo a&nbsp;proč se z&nbsp;výrobku může uvolňovat?</li>
+            <li>Smí se taková podlaha v&nbsp;EU prodávat? Kolikrát je limit překročen?</li>
+            <li>Co uděláte se zbožím na skladě a&nbsp;co změníte ve smlouvě s&nbsp;dodavatelem?</li>
+            <li>Jaké máte alternativy (jiné změkčovadlo, jiný materiál)?</li>
+          </ol>
+        </div>
+        <div class="col">
+          <div class="example-panel" style="padding:16px 22px">
+            <p class="prose small" style="font-size:22px; line-height:1.4; margin:0 0 6px"><b>Údaje:</b></p>
+            <p class="prose small" style="font-size:22px; line-height:1.4; margin:0 0 6px"><b>PVC</b> je tuhé: řetězce drží polární vazby C–Cl a&nbsp;slabé mezimolekulové síly. <b>DEHP</b> (C₂₄H₃₈O₄) je kapalná molekula, s&nbsp;řetězcem se jen mísí.</p>
+            <p class="prose small" style="font-size:22px; line-height:1.4; margin:0 0 6px"><b>REACH, př.&nbsp;XVII, položka 51:</b> DEHP, DBP, BBP, DIBP nejvýše <b>0,1&nbsp;%</b> hmotnosti měkčeného materiálu výrobku (od 7.&nbsp;7. 2020).</p>
+            <p class="prose small" style="font-size:22px; line-height:1.4; margin:0"><b>Náhrady:</b> DINCH, DOTP (jiná změkčovadla); linoleum, PP (jiné materiály).</p>
+          </div>
+        </div>
+      </div>
+      <div class="data-hint2">Podklad: ECHA, omezení ftalátů (Nařízení Komise (EU) 2018/2005).</div>
+      <aside class="notes">Případ propojuje strukturu polymeru (slabé mezimolekulové síly, aditivum není vázané) s&nbsp;regulací a&nbsp;řízením dodavatelů. Řešení na dalším slidu.</aside>
+    </section>
+
+    <!-- 41 solution C -->
+    <section>
+      <div class="kicker">Řešení C · ftalát v&nbsp;podlaze</div>
+      <div class="row">
+        <div class="col">
+          <div class="answer-panel">
+            <p><b>1.</b> Molekuly změkčovadla se vsunou mezi řetězce PVC a&nbsp;oslabí síly mezi nimi. <b>Nejsou kovalentně vázané</b>, proto pomalu migrují do prachu a&nbsp;ovzduší.</p>
+            <p><b>2.</b> <b>Ne.</b> DEHP, DBP, BBP a&nbsp;DIBP: max. <b>0,1&nbsp;%</b> v&nbsp;měkčeném materiálu výrobku (od 7.&nbsp;7. 2020). 12&nbsp;% je 120× víc.</p>
+            <p style="margin:0"><b>3.</b> Stáhnout z&nbsp;prodeje, informovat odběratele; ve smlouvě požadavek na shodu s&nbsp;REACH, prohlášení o&nbsp;složení, namátkové testy.</p>
+          </div>
+        </div>
+        <div class="col">
+          <div class="example-panel">
+            <p class="prose tight"><b>4.</b> Náhradní změkčovadla (např. DINCH, DOTP) nebo podlaha bez PVC (linoleum, PP).</p>
+            <p class="prose tight mb0"><b>Pozor na „náhradu za horší“</b>: nová látka musí mít ověřený profil rizik. Proto EU prosazuje přístup <b>Safe and Sustainable by Design</b> (přednáška 6).</p>
+          </div>
+        </div>
+      </div>
+      <p class="src-line">Nařízení Komise (EU) 2018/2005, kterým se mění příloha XVII nařízení REACH (č. 1907/2006), položka 51.</p>
+      <aside class="notes">Položka 51 přílohy XVII REACH ve znění nařízení (EU) 2018/2005: DEHP, DBP, BBP a&nbsp;DIBP se nesmějí uvádět na trh ve výrobcích v&nbsp;koncentraci ≥&nbsp;0,1&nbsp;% hmotnosti měkčeného materiálu, jednotlivě ani v&nbsp;kombinaci; použitelné od 7.&nbsp;července 2020 (výjimky např. pro výrobky výhradně pro venkovní použití bez kontaktu s&nbsp;kůží, zdravotnické prostředky, některé starší výrobky). Podlahová krytina pro interiér pod omezení spadá. DEHP je navíc zařazen do přílohy XIV (povolování) jako látka toxická pro reprodukci a&nbsp;endokrinní disruptor. Odpovědnost za shodu nese ten, kdo výrobek uvádí na trh EU, tedy dovozce. Alternativy: DINCH (di-isononylcyklohexan-1,2-dikarboxylát), DOTP/DEHT (tereftalát). I&nbsp;u&nbsp;nich sledujte hodnocení ECHA. Ověřte aktuální znění na webu ECHA před výukou.</aside>
+    </section>
+
+    <!-- 42 summary -->
     <section>
       <div class="kicker">Shrnutí</div>
       <div class="goal-list tight">
-        <div class="item"><span class="dot"></span><span>Plasty vznikají hlavně z ropy a plynu. Parní krakování láme velké molekuly na ethylen a propylen.</span></div>
-        <div class="item"><span class="dot"></span><span>Adiční polymery (PE, PP) lze přetavit, kondenzační (PET) i chemicky rozpojit.</span></div>
-        <div class="item"><span class="dot"></span><span>Z plastového odpadu světa se recykluje ~9 %, v Evropě ~12 %.</span></div>
-        <div class="item"><span class="dot"></span><span>„Bio-based“ ≠ „biodegradable“. Bioplasty jsou ~0,5 % trhu.</span></div>
-        <div class="item"><span class="dot"></span><span>Nové zdroje uhlíku (biomasa, recyklát, CO₂) používají stejné chemické procesy.</span></div>
+        <div class="item"><span class="dot"></span><span>~90&nbsp;% uhlíku chemie pochází z&nbsp;<b>ropy a&nbsp;plynu</b>. Evropa krakuje naftu, USA a&nbsp;Blízký východ ethan, Čína využívá i&nbsp;uhlí.</span></div>
+        <div class="item"><span class="dot"></span><span><b>Destilace</b> dělí, <b>krakování</b> štěpí na olefiny, <b>reformování</b> dává aromáty a&nbsp;vodík, <b>syntézní plyn</b> staví z&nbsp;malých molekul.</span></div>
+        <div class="item"><span class="dot"></span><span><b>Řetězová</b> polymerace (PE, PP, PVC, PS) nic neodštěpuje; <b>stupňovitá</b> (PET, nylon, PUR) spojuje funkční skupiny.</span></div>
+        <div class="item"><span class="dot"></span><span>Struktura řetězců a&nbsp;<b>aditiva</b> určují vlastnosti, rizika i&nbsp;to, co s&nbsp;plastem půjde udělat na konci života.</span></div>
+        <div class="item"><span class="dot"></span><span>Uhlík v&nbsp;plastu je <b>odložená emise</b>: 1&nbsp;kg PE = 3,14&nbsp;kg CO₂ při spálení.</span></div>
       </div>
+      <aside class="notes">Vraťte se k&nbsp;cílům (slide 2). Otázka na závěr před prezentacemi: „Kdybyste řídili udržitelnost v&nbsp;mlékárně, která z&nbsp;dnešních informací by změnila vaše rozhodnutí nejvíc?“</aside>
     </section>
 
-    <!-- 20 sources -->
+    <!-- 43 sources 1 -->
     <section>
-      <div class="kicker">Zdroje dat dne</div>
+      <div class="kicker">Zdroje (1/2)</div>
       <div class="src-grid">
-        <div class="src-item"><b>OWID · Plastic Pollution</b><span>Výroba, osud odpadu, recyklace podle regionů, odpad na obyvatele. Data OECD.</span><div class="use">seminář 5, T5, T6</div></div>
-        <div class="src-item"><b>Eurostat</b><span>Obalové odpady a míra recyklace podle zemí EU.</span><div class="use">EU, ČR</div></div>
-        <div class="src-item"><b>Plastics Europe · European Bioplastics</b><span>Data průmyslových sdružení. Užitečná, ale čtěte je kriticky: kdo je vydává a proč.</span><div class="use">T6</div></div>
-        <div class="src-item"><b>EUR-Lex</b><span>Znění směrnice o jednorázových plastech a nařízení o obalech.</span><div class="use">pravidla</div></div>
+        <div class="src-item"><b>IEA (2018, 2023, 2025)</b><span><i>The Future of Petrochemicals</i>; <i>Chemicals</i> (TCEP); <i>Oil 2025</i>; <i>About</i>, iea.org. IEA, Paris. CC BY 4.0.</span><div class="use">slidy 3–4, 6–10</div></div>
+        <div class="src-item"><b>Geyer, Jambeck, Law (2017)</b><span>Production, use, and fate of all plastics ever made. <i>Sci. Adv.</i> 3: e1700782.</span><div class="use">slidy 5, 33</div></div>
+        <div class="src-item"><b>OECD (2022) · Our World in Data</b><span><i>Global Plastics Outlook</i>; OWID, Plastic Pollution (CC BY).</span><div class="use">slidy 5, 32–33</div></div>
+        <div class="src-item"><b>Blažek, Rábl (2006)</b><span><i>Základy zpracování a&nbsp;využití ropy</i>. 2.&nbsp;vyd. VŠCHT Praha.</span><div class="use">slidy 11, 16–17</div></div>
+        <div class="src-item"><b>Zimmermann, Walzl (2009)</b><span>Ethylene. <i>Ullmann’s Encyclopedia of Industrial Chemistry</i>. Wiley-VCH.</span><div class="use">slidy 12–13</div></div>
+        <div class="src-item"><b>Peer, Najser, Chlond (2013)</b><span>Syntéza kapalných paliv. Energie z&nbsp;biomasy XIV, Lednice.</span><div class="use">slide 18</div></div>
       </div>
+      <aside class="notes">Zdůrazněte, které zdroje jsou recenzované (Sci. Adv., J. Hazard. Mater., ES&amp;T), které jsou mezinárodní instituce (IEA, OECD) a&nbsp;které průmyslová sdružení (Petrochemicals Europe, PlasticsEurope). Zdroje a&nbsp;výroba organických látek (2025), z&nbsp;níž jsou překreslena schémata krakování a&nbsp;reformování.</aside>
     </section>
 
-    <!-- 21 presentations -->
+    <!-- 44 sources 2 -->
     <section>
-      <div class="kicker">Studentské prezentace · 2. 12.</div>
+      <div class="kicker">Zdroje (2/2)</div>
+      <div class="src-grid">
+        <div class="src-item"><b>Petrochemicals Europe (2023)</b><span><i>Petrochemistry Flowchart</i>, verze 1, petrochemistry.eu (průmyslové sdružení).</span><div class="use">slidy 19–21</div></div>
+        <div class="src-item"><b>Hahladakis et&nbsp;al. (2018)</b><span>An overview of chemical additives present in plastics. <i>J. Hazard. Mater.</i> 344: 179–199.</span><div class="use">slide 30</div></div>
+        <div class="src-item"><b>Wiesinger, Wang, Hellweg (2021)</b><span>Deep dive into plastic monomers, additives, and processing aids. <i>Environ. Sci. Technol.</i> 55: 9339–9351.</span><div class="use">slide 30</div></div>
+        <div class="src-item"><b>Nařízení Komise (EU) 2018/2005</b><span>Změna přílohy XVII nařízení REACH (ES) č.&nbsp;1907/2006, položka 51 (ftaláty).</span><div class="use">úloha C</div></div>
+        <div class="src-item"><b>WRI, WBCSD (2011)</b><span><i>GHG Protocol Corporate Value Chain (Scope 3) Standard</i>.</span><div class="use">úloha B</div></div>
+        <div class="src-item"><b>PlasticsEurope · Eco-profiles</b><span>Emisní faktory výroby polymerů (průmyslové sdružení). ASTM D7611 (identifikační kódy).</span><div class="use">úloha B, slide 31</div></div>
+      </div>
+      <aside class="notes">Další zdroje v&nbsp;poznámkách ke slidům: Amghizar et&nbsp;al. (2020), React. Chem. Eng. 5: 239–257 (emise a&nbsp;inovace parního krakování); rozhodnutí Komise 97/129/ES (identifikace obalových materiálů); nobelprize.org (Ziegler, Natta 1963).</aside>
+    </section>
+
+    <!-- 45 student presentations -->
+    <section>
+      <div class="kicker">Studentské prezentace · 2.&nbsp;12.</div>
       <div class="slot-grid">
         <div class="slot-card">
-          <div class="slot-id">T5 · 10 + 5 min</div>
+          <div class="slot-id">T5 · 10&nbsp;+&nbsp;5&nbsp;min</div>
           <h4>Recyklace plastů: kolik se jich opravdu recykluje?</h4>
-          <p>Svět, EU, Česko. Vytříděno vs. recyklováno.</p>
+          <p>Ve světě, v&nbsp;EU a&nbsp;v&nbsp;Česku, mechanická a&nbsp;chemická recyklace, co čísla měří; ověření jednoho tvrzení.</p>
           <div class="who">prezentuje: ____________</div>
         </div>
         <div class="slot-card">
-          <div class="slot-id">T6 · 10 + 5 min</div>
+          <div class="slot-id">T6 · 10&nbsp;+&nbsp;5&nbsp;min</div>
           <h4>Bioplasty: řešení, nebo marketing?</h4>
-          <p>Podíl na trhu, typy, ověření tvrzení o rozložitelnosti.</p>
+          <p>„Biologicky založený“ vs. „biologicky rozložitelný“, PLA a&nbsp;bio-PE, podíl na trhu; ověření jednoho tvrzení.</p>
           <div class="who">prezentuje: ____________</div>
         </div>
       </div>
-      <p class="caption" style="margin-top:22px;">Zadání a hodnocení: <a href="zadani-projektu.html">zadani-projektu.html</a></p>
+      <p class="caption" style="margin-top:22px;">Zadání a&nbsp;hodnocení: <a href="zadani-projektu.html">zadani-projektu.html</a></p>
+      <div class="audience-instructions"><b>Pro posluchače:</b> dělejte si poznámky k&nbsp;hlavním tvrzením, číslům a&nbsp;zdrojům. Po prezentaci položte alespoň jednu věcnou otázku nebo přispějte do diskuse.</div>
+      <aside class="notes">Hlídejte čas (po 11&nbsp;min ukončit). Po prezentaci nejdřív otázka prezentujícího pro publikum, pak dotazy. Možné doplňující otázky s&nbsp;vazbou na dnešní výklad: T5 „Proč jde PET chemicky rozložit zpět na monomery a&nbsp;PE ne?“ (esterová vazba vs. uhlíková páteř, slide 26); „Je spálení plastu v&nbsp;ZEVO recyklace?“ (ne, energetické využití; 3,14&nbsp;kg CO₂/kg PE). T6 „Bio-PE je chemicky stejný jako PE. Co z&nbsp;toho plyne pro jeho rozložitelnost a&nbsp;recyklaci?“; „Jaký podíl uhlíku v&nbsp;PET pochází z&nbsp;ethylenglykolu?“ (2 z&nbsp;10, slide 28).</aside>
     </section>
 
   </div>
